@@ -76,32 +76,31 @@ function ProductCard({ listing }) {
   }
 
   return (
-    <article className={`relative flex flex-col rounded-[28px] bg-white p-5 shadow-sm ring-1 ${product.isNew ? "ring-[#A50034]" : "ring-lg-line"}`}>
-      <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0 flex-1">
-          {promo ? (
-            <PromoBadge promo={promo} size="chip" />
-          ) : gift ? (
-            <span className="inline-flex rounded-md bg-[#111] px-2 py-0.5 text-[11px] font-bold text-[#FFD100]">{t("pdp.giftBanner")}</span>
-          ) : (
-            <span className="text-[11px] font-semibold text-lg-muted">{t("catalog.subscribe")}</span>
-          )}
-        </div>
-        <Icon className="h-4 w-4 shrink-0 text-lg-muted" />
+    <article className={`relative flex flex-col rounded-[28px] bg-white p-5 pt-14 shadow-sm ring-1 ${product.isNew ? "ring-[#A50034]" : "ring-lg-line"}`}>
+      <div className="absolute left-4 top-4 z-10 max-w-[calc(100%-4.5rem)]">
+        {promo ? (
+          <PromoBadge promo={promo} size="chip" />
+        ) : gift ? (
+          <span className="inline-flex rounded-md bg-[#111] px-2 py-0.5 text-[11px] font-bold text-[#FFD100]">{t("pdp.giftBanner")}</span>
+        ) : (
+          <span className="text-[11px] font-semibold text-lg-muted">{t("catalog.subscribe")}</span>
+        )}
       </div>
-      <div className="relative flex h-44 items-center justify-center">
-        {product.isNew ? (
-          <span className="absolute left-0 top-2 rounded-md bg-[#A50034] px-2 py-0.5 text-[11px] font-black tracking-wide text-white">
-            {t("catalog.new")}
-          </span>
-        ) : null}
+      {product.isNew ? (
+        <span className="absolute right-4 top-4 rounded-md bg-[#A50034] px-2 py-0.5 text-[11px] font-black tracking-wide text-white">
+          {t("catalog.new")}
+        </span>
+      ) : (
+        <Icon className="absolute right-4 top-5 h-4 w-4 text-lg-muted" />
+      )}
+      <div className="relative flex h-[12.65rem] items-center justify-center">
         {waitingPhoto ? (
           <div className="flex flex-col items-center gap-2 text-center">
             <Icon className="h-8 w-8 text-lg-muted/70" />
             <p className="text-[11px] text-lg-muted">{t("catalog.photoComing")}</p>
           </div>
         ) : (
-          <img src={image} alt={title} className="max-h-40 object-contain" />
+          <img src={image} alt={title} className="max-h-[11.5rem] object-contain" />
         )}
       </div>
       {showColors ? (
@@ -154,15 +153,18 @@ function ProductCard({ listing }) {
       <p className="mt-4 text-xs text-lg-muted">{t("catalog.subscription")}</p>
       {deal.now != null ? (
         <div>
-          <p className={`text-2xl font-semibold ${theme?.price || "text-lg-red"}`}>
-            RM {deal.now}
-            <span className="text-sm font-medium text-lg-muted"> {t("catalog.perMonth")}</span>
+          <p className="text-[30px] font-extrabold leading-none tracking-tight text-[#A50034]">
+            {t("catalog.monthPrice", { n: deal.now })}
           </p>
-          {deal.list != null && deal.list !== deal.now ? (
-            <p className="mt-1 text-[11px] font-medium text-lg-muted">
-              <span className="line-through">RM {deal.list}</span>
-              {deal.introMonths ? t("catalog.firstMonths", { n: deal.introMonths }) : theme?.line ? ` · ${theme.line.toLowerCase()}` : ""}
-            </p>
+          {deal.introMonths ? (
+            <>
+              <p className="mt-2 text-sm font-semibold leading-5 text-lg-ink">{t("catalog.forFirstMonths", { n: deal.introMonths })}</p>
+              {deal.after != null ? (
+                <p className="mt-1 text-sm leading-5 text-lg-muted">{t("catalog.thereafter", { n: deal.after })}</p>
+              ) : null}
+            </>
+          ) : theme?.line ? (
+            <p className="mt-2 text-sm font-medium leading-5 text-lg-muted">{theme.line}</p>
           ) : null}
           {promo?.allowPromotionStacking && promo?.stackedPrice != null ? <ExtraDiscountNote promo={promo} compact /> : null}
         </div>

@@ -7,8 +7,38 @@ export default function PromoBadge({ promo, size = "card" }) {
   if (!theme) return null
 
   if (size === "chip") {
+    const percent =
+      Number(promo?.percentOff) ||
+      (theme.kind === "intro88" ? 88 : theme.kind === "ohsem" || theme.kind === "half12" ? 50 : 0)
+    const cashOff =
+      Number(promo?.extraOff) ||
+      (theme.kind === "earlywave" || theme.kind === "artcool"
+        ? 5
+        : theme.kind === "rebate20"
+          ? 20
+          : theme.kind === "rebate15"
+            ? 15
+            : theme.kind === "rebate10"
+              ? 10
+              : 0)
+    if (percent > 0) {
+      return (
+        <span className="inline-flex items-end gap-1 rounded-md bg-[#A50034] px-2.5 py-1.5 text-white">
+          <span className="text-[24px] font-extrabold leading-none tracking-tight">{percent}%</span>
+          <span className="pb-px text-[13px] font-bold leading-none">OFF</span>
+        </span>
+      )
+    }
+    if (cashOff > 0) {
+      return (
+        <span className="inline-flex items-end gap-1 rounded-md bg-[#A50034] px-2.5 py-1.5 text-white">
+          <span className="text-[22px] font-extrabold leading-none tracking-tight">RM{cashOff}</span>
+          <span className="pb-px text-[13px] font-bold leading-none">OFF</span>
+        </span>
+      )
+    }
     return (
-      <span className={`inline-flex rounded-md px-2 py-0.5 text-[11px] font-bold ${theme.soft}`}>
+      <span className="inline-flex max-w-full rounded-md bg-[#A50034] px-2.5 py-1.5 text-[13px] font-bold leading-tight text-white">
         {theme.badge}
       </span>
     )

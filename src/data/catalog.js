@@ -2,6 +2,42 @@ import { PRODUCTS as BASE_PRODUCTS } from "./subscribe2026.js"
 import { EXTRA_PRODUCTS, OCTOBER_PROMOS, patchProducts } from "./campaign.js"
 import { evaluateProductPricing, giftForProduct, pricesActive, toPromo } from "./promoConfig.js"
 import { PROMOS as SHEET_PROMOS } from "./promos.js"
+import { LOCAL_PRODUCT_IMAGES } from "./localProductImages.js"
+
+function localProductImage(src) {
+  return (src && LOCAL_PRODUCT_IMAGES[src]) || src
+}
+
+function localStories(stories) {
+  return (stories || []).map((story) => ({ ...story, poster: localProductImage(story.poster) }))
+}
+
+function localizeProductImages(product) {
+  return {
+    ...product,
+    image: localProductImage(product.image),
+    gallery: (product.gallery || []).map(localProductImage),
+    stories: product.stories ? localStories(product.stories) : product.stories,
+    colors: (product.colors || []).map((color) => ({
+      ...color,
+      image: localProductImage(color.image),
+      gallery: (color.gallery || []).map(localProductImage),
+      variants: Object.fromEntries(
+        Object.entries(color.variants || {}).map(([key, variant]) => [
+          key,
+          {
+            ...variant,
+            image: localProductImage(variant.image),
+            gallery: (variant.gallery || []).map(localProductImage),
+            detail: variant.detail
+              ? { ...variant.detail, stories: variant.detail.stories ? localStories(variant.detail.stories) : variant.detail.stories }
+              : variant.detail,
+          },
+        ]),
+      ),
+    })),
+  }
+}
 
 function mergePromos(...lists) {
   const seen = new Set()
@@ -31,9 +67,9 @@ function borrowSellingCopy(products) {
   return products
 }
 
-export const PRODUCTS = borrowSellingCopy(patchProducts([...EXTRA_PRODUCTS, ...BASE_PRODUCTS])).filter(
-  (product) => !product.paused,
-)
+export const PRODUCTS = borrowSellingCopy(patchProducts([...EXTRA_PRODUCTS, ...BASE_PRODUCTS]))
+  .filter((product) => !product.paused)
+  .map(localizeProductImages)
 
 export const CDN = "https://www.lg.com/content/dam"
 

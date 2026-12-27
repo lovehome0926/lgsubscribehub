@@ -1,353 +1,353 @@
 export const PHOTO_CROP = {
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-01.jpg": {
+  "/products/hosted/a60953eaf1be909b.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-02.jpg": {
+  "/products/hosted/22a92138346aa512.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-03.jpg": {
+  "/products/hosted/c01cd2db78ec62c4.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-04.jpg": {
+  "/products/hosted/7a89c02987884742.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-05.jpg": {
+  "/products/hosted/6b10045e696c3774.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-06.jpg": {
+  "/products/hosted/a317e2ae66e07331.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-07.jpg": {
+  "/products/hosted/294645c42f4cc40f.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-08.jpg": {
+  "/products/hosted/a3239acaa762f1f7.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-05-1-uv-sanitization.jpg": {
+  "/products/hosted/86908e5b55bee3ac.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-06-1-filter.jpg": {
+  "/products/hosted/dcd47dcfeb7e7233.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-07-certified.jpg": {
+  "/products/hosted/82e5dfda5361f1b4.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-09-1-volume-control.jpg": {
+  "/products/hosted/d7e19c0492f5b0bd.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-10-1-adjustable-temperature.jpg": {
+  "/products/hosted/94d3b918b790a752.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-11-1-clean-lamp.jpg": {
+  "/products/hosted/b737532d19fd3e68.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-15-1-1-spout-cleaning.jpg": {
+  "/products/hosted/3705bd5c0d2d27fa.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/water-purifier-atom-u-2025-wu525bs-feature-04-2-auto-sanitize-d.jpg": {
+  "/products/hosted/2aea1cee782b4e67.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-01.jpg": {
+  "/products/hosted/0f83d72e2abb8da5.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-02.jpg": {
+  "/products/hosted/7e0685901b056d55.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-03.jpg": {
+  "/products/hosted/8b62422705946bfc.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-04.jpg": {
+  "/products/hosted/22406a4eabfd09a0.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-05.jpg": {
+  "/products/hosted/b468b93b8cafa772.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-06.jpg": {
+  "/products/hosted/7982dbe90b49cf85.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-07.jpg": {
+  "/products/hosted/8cfb85123f754072.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/wu525bs/gallery/gallery/water-purifier-atom-u-2025-wu525bs-gallery-gallery-2010-08.jpg": {
+  "/products/hosted/629f783062f5b741.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-05-1-uv-sanitization.jpg": {
+  "/products/hosted/be8bdf34fcffb3bf.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-06-1-filter.jpg": {
+  "/products/hosted/728e29590629632d.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-07-certified.jpg": {
+  "/products/hosted/ccfaaf6fe8e2b5f8.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-09-1-volume-control.jpg": {
+  "/products/hosted/0887df5b5d36d3c2.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-10-1-adjustable-temperature.jpg": {
+  "/products/hosted/1323f37aeb47f4c6.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-11-1-clean-lamp.jpg": {
+  "/products/hosted/f257bd9801c65ba5.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-15-1-1-spout-cleaning.jpg": {
+  "/products/hosted/5a943d62ef0c3d0d.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/image-update/water-purifier/feature/desktop/silver/water-purifier-atom-u-silver-2025-wu525bs-feature-04-2-auto-sanitize-d.jpg": {
+  "/products/hosted/5b4122a07d63b69d.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-01.jpg": {
+  "/products/hosted/45562ec8b810331c.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-02.jpg": {
+  "/products/hosted/314d6f0365480595.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-03.jpg": {
+  "/products/hosted/0055a438586e00b4.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-04.jpg": {
+  "/products/hosted/5a9c15752702f840.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-05.jpg": {
+  "/products/hosted/c6350f73b6a1daac.webp": {
     "side": "left",
     "ratio": 0.338
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-06.jpg": {
+  "/products/hosted/dc57ede64d04c34f.webp": {
     "side": "left",
     "ratio": 0.338
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-07.jpg": {
+  "/products/hosted/57fb22ad1b17b605.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_agyrlml_eaml_my_c/gallery/D-08.jpg": {
+  "/products/hosted/a290f1cb09ee26f2.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-03-01-Design-desktop(thumbnail).jpg": {
+  "/products/hosted/2a496f2f107492f6.webp": {
     "side": "left",
     "ratio": 0.35
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-03-05-Design-desktop.jpg": {
+  "/products/hosted/7cdf0bc1894dd360.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-04-01-Convenience-desktop(thumbnail).jpg": {
+  "/products/hosted/f69522d4f1f90ab9.webp": {
     "side": "left",
     "ratio": 0.188
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-04-03-Convenience-desktop(thumbnail).jpg": {
+  "/products/hosted/a8e2c6385aa7fab6.webp": {
     "side": "left",
     "ratio": 0.175
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-05-01-Hygiene-desktop(thumbnail).jpg": {
+  "/products/hosted/1c616d46f73fd86a.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-05-05-Hygiene-desktop(thumbnail).jpg": {
+  "/products/hosted/6539c4c531be0e0b.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-05-06-Hygiene-desktop.jpg": {
+  "/products/hosted/0659ddbeff2acbda.webp": {
     "side": "right",
     "ratio": 0.165
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/HA-Puricare-ATOM-V-06-01-ThinQ-desktop.jpg": {
+  "/products/hosted/856b34a2aeb70754.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/D-01.jpg": {
+  "/products/hosted/23cf495064ef3721.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-02.jpg": {
+  "/products/hosted/a12450fdb340e3c9.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-03.jpg": {
+  "/products/hosted/01fa39bbb87b2d95.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-04.jpg": {
+  "/products/hosted/7cf786069c13ce54.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-05.jpg": {
+  "/products/hosted/dafa43dc86017146.webp": {
     "side": "left",
     "ratio": 0.338
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-06.jpg": {
+  "/products/hosted/505d686e1f0f8879.webp": {
     "side": "left",
     "ratio": 0.338
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-07.jpg": {
+  "/products/hosted/ca586f1d7b803407.webp": {
     "side": "left",
     "ratio": 0.4
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd518an_abgrlml_eaml_my_c/gallery/DZ-08.jpg": {
+  "/products/hosted/0af3591768cce3e6.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D1.jpg": {
+  "/products/hosted/0c18565dac09083c.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D2.jpg": {
+  "/products/hosted/4c947fd94869d163.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D3.jpg": {
+  "/products/hosted/4187e92cdebedcb0.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D4.jpg": {
+  "/products/hosted/ada4e919824a1999.webp": {
     "side": "right",
     "ratio": 0.402
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D5.jpg": {
+  "/products/hosted/74bfcfefe594a0c5.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D6.jpg": {
+  "/products/hosted/e74c76c3e0ad9337.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D7.jpg": {
+  "/products/hosted/8c6b80fd2d867073.webp": {
     "side": "left",
     "ratio": 0.425
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_anvrlml_eaml_my_c/gallery/D8.jpg": {
+  "/products/hosted/e505528eed632e3e.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-02-Desktop.jpg": {
+  "/products/hosted/ad283baf5b19a7d0.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-03-Desktop.jpg": {
+  "/products/hosted/6367f4f5142c9e05.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-04-Desktop(thumbnail).jpg": {
+  "/products/hosted/da5f03b8bb8195b3.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-06-Desktop.jpg": {
+  "/products/hosted/8ad079cfc6150f4d.webp": {
     "side": "right",
     "ratio": 0.54
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-08-Desktop.jpg": {
+  "/products/hosted/b2e4db226c919448.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-10-Desktop(thumbnail).jpg": {
+  "/products/hosted/e6aee5741e0c56ca.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-14-01-Desktop.jpg": {
+  "/products/hosted/8e2144227137d15b.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/hc/features/HA-Puricare-WD516AN-Navy-15-Desktop2.jpg": {
+  "/products/hosted/ecb32c55fcc3e91c.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-01.jpg": {
+  "/products/hosted/e30352f32252c2e2.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-02.jpg": {
+  "/products/hosted/3fec80c2a7ea5d47.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-03.jpg": {
+  "/products/hosted/21542ebbbfee3e5f.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-04.jpg": {
+  "/products/hosted/b5f696ac91864192.webp": {
     "side": "right",
     "ratio": 0.377
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-05.jpg": {
+  "/products/hosted/05186392284dbfd8.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-06.jpg": {
+  "/products/hosted/69c9df67aa311cf4.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-07.jpg": {
+  "/products/hosted/e36b82ff50860772.webp": {
     "side": "left",
     "ratio": 0.425
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/gallery/D-08.jpg": {
+  "/products/hosted/bc20613321984d50.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_awhrlml_eaml_my_c/features/HA-Puricare-WD516AN-Navy-02-Desktop.jpg": {
+  "/products/hosted/f8d962fb7a671200.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/features/HA-Puricare-WD516AN-Silver-03-Desktop.jpg": {
+  "/products/hosted/e956b1b36abb0805.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_awhrlml_eaml_my_c/features/HA-Puricare-WD516AN-Navy-04-Desktop(thumbnail).jpg": {
+  "/products/hosted/2d2fd93e36932fcc.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/features/HA-Puricare-WD516AN-Silver-06-Desktop.jpg": {
+  "/products/hosted/449b8b7fbfe1475b.webp": {
     "side": "right",
     "ratio": 0.54
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/features/HA-Puricare-WD516AN-Silver-08-Desktop.jpg": {
+  "/products/hosted/06c5e08f178a9dc2.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_awhrlml_eaml_my_c/features/HA-Puricare-WD516AN-Navy-10-Desktop(thumbnail).jpg": {
+  "/products/hosted/289b763fffc3ab2f.webp": {
     "side": "none",
     "ratio": 0
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/features/HA-Puricare-WD516AN-Silver-11-01-Desktop.jpg": {
+  "/products/hosted/1077cbbe1b2a6a9f.webp": {
     "side": "left",
     "ratio": 0.544
   },
-  "https://www.lg.com/content/dam/channel/wcms/my/images/puricare/wd516an_aslrlml_eaml_my_c/features/HA-Puricare-WD516AN-Silver-13-01-Desktop.jpg": {
+  "/products/hosted/eec64d64fa71dc81.webp": {
     "side": "none",
     "ratio": 0
   }

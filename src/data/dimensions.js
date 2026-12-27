@@ -22,6 +22,9 @@ export const DIMENSION_FACTS = {
   WT2520NHEGR: [product("700 x 1890 x 830")],
   "S3-Q2412GZC": [product("967 x 383 x 296")],
   GXJB18JBQRC: [product("835 x 1860 x 696")],
+  GXJB18HBGVR: [product("835 x 1860 x 696")],
+  RX10VHP3WR: [product("600 x 850 x 660")],
+  "32LX6BDGA": [product("724 x 421 x 28.5")],
 }
 
 // Leaflet DST-102026 is the source for models whose LG page had no dimension line.

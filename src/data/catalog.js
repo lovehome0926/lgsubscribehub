@@ -87,8 +87,8 @@ export const CATEGORY_GROUPS = [
   {
     id: "living",
     name: "TV & Living",
-    blurb: "OLED and QNED screens for the living room.",
-    categories: ["TVs", "Massage Chairs"],
+    blurb: "OLED, QNED and StanbyME screens for the living room.",
+    categories: ["TVs", "Massage Chairs", "Lifestyle Screens"],
   },
 ]
 
@@ -333,13 +333,10 @@ export function promoKind(promo) {
 
 export const PROMO_TABS = [
   { id: "ohsem", label: "50% First 9 Mths", short: "50% 9 MTHS" },
-  { id: "half12", label: "50% First 12 Mths", short: "50% 12 MTHS" },
-  { id: "rebate20", label: "RM20 Off", short: "RM20 OFF" },
-  { id: "rebate15", label: "RM15 Off", short: "RM15 OFF" },
-  { id: "rebate10", label: "RM10 Off", short: "RM10 OFF" },
-  { id: "flat", label: "RM99 Flat", short: "RM99" },
-  { id: "artcool", label: "RM5 Off", short: "RM5 OFF" },
-  { id: "aircombo", label: "Air Combo RM15", short: "COMBO RM15" },
+  { id: "intro88", label: "88% Off", short: "88% OFF" },
+  { id: "fullterm", label: "Monthly offer", short: "OFFER" },
+  { id: "earlywave", label: "Early Wave RM5", short: "RM5 OFF" },
+  { id: "stanby", label: "StanbyME RM119", short: "RM119" },
 ]
 
 const THEMES = {
@@ -407,6 +404,38 @@ const THEMES = {
     soft: "bg-[#CCFBF1] text-[#0F766E]",
     price: "text-[#0F766E]",
   },
+  intro88: {
+    kicker: "Intro price",
+    badge: "88% OFF",
+    className: "bg-[#FFB800] text-[#111] shadow-[0_10px_24px_rgba(255,184,0,0.38)]",
+    tab: "bg-[#FFB800] text-[#111] ring-[#FFB800]",
+    soft: "bg-[#FFF4CC] text-[#7A4B00]",
+    price: "text-[#B8860B]",
+  },
+  fullterm: {
+    kicker: "Monthly offer",
+    badge: "Promotional monthly price",
+    className: "bg-[#0B6E99] text-white shadow-[0_10px_24px_rgba(11,110,153,0.32)]",
+    tab: "bg-[#0B6E99] text-white ring-[#0B6E99]",
+    soft: "bg-[#E6F4FA] text-[#0B6E99]",
+    price: "text-[#0B6E99]",
+  },
+  earlywave: {
+    kicker: "Early Wave",
+    badge: "RM5 OFF Monthly",
+    className: "bg-[#155E75] text-white shadow-[0_10px_24px_rgba(21,94,117,0.32)]",
+    tab: "bg-[#155E75] text-white ring-[#155E75]",
+    soft: "bg-[#E0F2FE] text-[#155E75]",
+    price: "text-[#155E75]",
+  },
+  stanby: {
+    kicker: "StanbyME 2",
+    badge: "RM119/mth",
+    className: "bg-[#111111] text-[#FFD100] shadow-[0_10px_24px_rgba(17,17,17,0.28)]",
+    tab: "bg-[#111111] text-[#FFD100] ring-[#111111]",
+    soft: "bg-[#111111] text-[#FFD100]",
+    price: "text-[#E10600]",
+  },
   other: {
     kicker: "Offer",
     badge: "PROMO",
@@ -431,10 +460,13 @@ export function promoTheme(promo) {
     line = months ? `First ${months} months` : "Pay half now"
   } else if (kind === "rebate20" || kind === "rebate15" || kind === "rebate10" || kind === "artcool" || kind === "aircombo") {
     badge = promo.badge || theme.badge
-    line = kind === "aircombo" ? "AS65 + AS30 only, until contract end" : cash ? `RM${cash} off / month` : "Every month"
+    line = cash ? `RM${cash} off / month` : "Every month"
   } else if (kind === "flat") {
     badge = promo.badge || theme.badge
     line = "Till contract end"
+  } else if (kind === "intro88" || kind === "fullterm" || kind === "earlywave" || kind === "stanby") {
+    badge = promo.badge || theme.badge
+    line = promo.introMonths ? `First ${promo.introMonths} months` : "Promotional monthly price"
   }
   return {
     kind,
@@ -465,6 +497,8 @@ export function promoCopy(promo, t) {
   if (kind === "ohsem" || kind === "half12") line = months ? t("promo.line.halfMonths", { n: months }) : t("promo.line.ohsem")
   else if (kind === "rebate20" || kind === "rebate15" || kind === "rebate10" || kind === "artcool" || kind === "aircombo") line = t(`promo.line.${kind}`)
   else if (kind === "flat") line = t("promo.line.flat")
+  else if (kind === "intro88") line = months ? t("promo.line.halfMonths", { n: months }) : t("promo.line.intro88")
+  else if (kind === "fullterm" || kind === "earlywave" || kind === "stanby") line = t(`promo.line.${kind}`)
   let detail
   if (months && price != null && promo.afterPrice != null) {
     detail = t("promo.detail.intro", { now: price, months, after: promo.afterPrice })

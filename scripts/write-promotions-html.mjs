@@ -9,10 +9,10 @@ import en from "../src/i18n/en.js"
 const PROMOTIONS = {
   title: "LG Subscribe Promotions & Monthly Deals | Special Rental Rates Malaysia",
   description:
-    "Explore the latest official LG Subscribe promotions in Malaysia. Enjoy promotional monthly rental rates, 50% off selected months, free installation, and official CareShip service.",
+    "Explore the latest official LG Subscribe promotions in Malaysia. See Q1 2027 promotional monthly rates, free installation, and official CareShip service.",
   ogTitle: "LG Subscribe Monthly Promotions & Official Deals",
   ogDescription:
-    "Discover the latest monthly LG Rent Up & Subscription deals in Malaysia. Free installation & CareShip included.",
+    "See the current LG Subscribe monthly promotions in Malaysia. Free installation and CareShip included.",
 }
 
 function fill(template, vars) {

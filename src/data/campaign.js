@@ -1,6 +1,7 @@
 // Product patches only. October prices live in promoConfig.evaluateProductPricing.
 import { AS60GLSG0 } from "./as60glsg0.js"
 import { FV1450S2W, FX1411R5WR, GXJB18JBQRC } from "./newModels.js"
+import { GXJB18HBGVR, LX6BDGA, TV2517DV3B } from "./q1Models.js"
 import { DIMENSION_FACTS } from "./dimensions.js"
 import { applyF2520Name, applyFx1412 } from "./fx1412.js"
 export { CAMPAIGN, campaignActive } from "./promoConfig.js"
@@ -8,30 +9,62 @@ export { CAMPAIGN, campaignActive } from "./promoConfig.js"
 export const OCTOBER_PROMOS = []
 export const MERDEKA_PROMOS = OCTOBER_PROMOS
 
-export const PAUSED_MODELS = ["GC-X24FFC7R", "MH21RRY", "RX10VHP3WR"]
-export const DELISTED_MODELS = ["DFC533FV", "DFC335HM", "F2515NREG"]
+export const PAUSED_MODELS = ["GC-X24FFC7R", "MH21RRY"]
+export const DELISTED_MODELS = [
+  "DFC533FV",
+  "DFC335HM",
+  "F2515NREG",
+  "GV-K25FFGER",
+  "F2520SNEKR",
+  "TV2520SV9KR",
+  "TX2522AT9GR",
+  "S3-Q12JARPA",
+  "S3-Q24K2RPA",
+  "S3WF",
+  "FV1450S2W",
+]
 
-export const EXTRA_PRODUCTS = [FV1450S2W, FX1411R5WR, GXJB18JBQRC, AS60GLSG0]
+export const EXTRA_PRODUCTS = [FV1450S2W, FX1411R5WR, GXJB18JBQRC, AS60GLSG0, TV2517DV3B, GXJB18HBGVR, LX6BDGA]
 
-function patchF2515(product) {
-  if (product.model !== "F2515RNTKAR") return product
+function withSubscribe(product, subscribe) {
   return {
     ...product,
-    specs: product.specs.map((spec) => {
-      const seven = spec.pricing?.subscribe?.[84]
-      if (!seven || seven.combined != null) return spec
-      return {
-        ...spec,
-        pricing: {
-          ...spec.pricing,
-          subscribe: {
-            ...spec.pricing.subscribe,
-            84: { ...seven, combined: 85 },
-          },
-        },
-      }
-    }),
+    specs: product.specs.map((spec, index) =>
+      index === 0
+        ? {
+            ...spec,
+            pricing: {
+              ...spec.pricing,
+              subscribe: { ...spec.pricing.subscribe, ...subscribe },
+            },
+          }
+        : spec,
+    ),
   }
+}
+
+function patchQ1Normals(product) {
+  if (product.model === "GC-J257SQNW") {
+    return withSubscribe(product, { 60: { visit: { 6: null, 12: 153, 24: 133 } } })
+  }
+  if (product.model === "F2515RNTKAR") {
+    return withSubscribe(product, {
+      60: { combined: 130, visit: { 6: 140, 12: null, 24: null } },
+      84: { combined: 110, visit: { 6: 120, 12: null, 24: null } },
+    })
+  }
+  if (product.model === "WT2520NHEGR") {
+    return withSubscribe(product, {
+      60: { combined: 270, visit: { 6: 280, 12: null, 24: null } },
+      84: { combined: 250, visit: { 6: 260, 12: null, 24: null } },
+    })
+  }
+  if (product.model === "WT1410NHB") {
+    return withSubscribe(product, {
+      84: { combined: 169, visit: { 6: 179, 12: null, 24: null } },
+    })
+  }
+  return product
 }
 
 function withGallery(product, gallery, detail) {
@@ -160,13 +193,11 @@ function applyB257Hero(product) {
 export function patchProducts(products) {
   const f2520 = products.find((item) => item.model === "F2520SNEKR")
   const dualcoolAi = products.find((item) => item.model === "S3-Q120AGZB")
-  return products
-    .filter((product) => !DELISTED_MODELS.includes(product.model))
-    .map((product) => {
-      let next = applyDimensions(
-        addWd518Colours(applyB257Hero(applyFx1412(applyF2520Name(patchF2515(applyDualcoolAiLook(product, dualcoolAi))), f2520))),
-      )
-      if (PAUSED_MODELS.includes(product.model)) next = { ...next, paused: true }
-      return next
-    })
+  return products.map((product) => {
+    let next = applyDimensions(
+      addWd518Colours(applyB257Hero(applyFx1412(applyF2520Name(patchQ1Normals(applyDualcoolAiLook(product, dualcoolAi))), f2520))),
+    )
+    if (PAUSED_MODELS.includes(product.model) || DELISTED_MODELS.includes(product.model)) next = { ...next, paused: true }
+    return next
+  })
 }

@@ -1,102 +1,294 @@
-// November 2026 specials sit on top of the ongoing 50% first-9-months rate.
-// They never replace the normal monthly price stored on the product, and they do not stack.
+// Q1 2027 prices come only from the confirmed brief.
+// Normal monthly prices stay on the product. Promo prices are the brief amounts, not recalculated.
+// The AS65 + AS30 combo is gone and is not configured here.
 
-const NOV_WIN = { start: "2026-11-01", end: "2026-11-30" }
+const Q1_WIN = { start: "2026-12-17", end: "2027-03-31" }
 
 export const CAMPAIGN = {
-  id: "november-ohsem-2026",
-  name: "LG November OHSEM Promotion 2026",
-  start: NOV_WIN.start,
-  end: NOV_WIN.end,
-  banner: "LG November OHSEM 2026 · 1–30 Nov · 50% for 12 months on selected plans · RM20 front load · RM5 ARTCOOL & QNED",
-  tag: "1–30 Nov · Free delivery, installation & CareShip",
+  id: "q1-2027",
+  name: "LG Subscribe Q1 2027",
+  start: Q1_WIN.start,
+  end: Q1_WIN.end,
+  banner: "Q1 2027 · 17 Dec 2026–31 Mar 2027 · promotional monthly prices on selected plans",
+  tag: "17 Dec 2026–31 Mar 2027 · Free delivery, installation & CareShip",
+}
+
+function klDay(date = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kuala_Lumpur",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(date)
 }
 
 export function campaignActive(date = new Date()) {
-  const start = new Date(`${CAMPAIGN.start}T00:00:00`)
-  const end = new Date(`${CAMPAIGN.end}T23:59:59`)
-  return date >= start && date <= end
+  const day = klDay(date)
+  return day >= CAMPAIGN.start && day <= CAMPAIGN.end
 }
 
-// The basic 9-month half-price offer has no end date.
-export function pricesActive() {
-  return true
+export function pricesActive(date = new Date()) {
+  return campaignActive(date) || true
 }
 
-export const OCT_WINDOW = NOV_WIN
-export const Q4_WINDOW = NOV_WIN
-export const OCT_MONTHS = [11]
-export const Q4_MONTHS = [11]
+export const OCT_WINDOW = Q1_WIN
+export const Q4_WINDOW = Q1_WIN
+export const OCT_MONTHS = [12, 1, 2, 3]
+export const Q4_MONTHS = [12, 1, 2, 3]
 
 export const FLAT99_MODELS = []
-export const REBATE20_MODELS = ["F2520SNEKR", "FV1450S2W"]
+export const REBATE20_MODELS = []
 export const REBATE15_MODELS = []
 export const AIR_COMBO_MODELS = []
 export const AIR_COMBO_OFF = 0
 export const AIR_COMBO_SKU = {}
 export const WASHTOWER_RATES = {}
 export const REBATE10_MODELS = []
-export const HALF12_MODELS = ["WD516AN", "WD518AN", "F2515RNTKAR", "FX1411R5WR", "TX2522AT9GR", "GC-B257KLJR", "GXJB18JBQRC"]
-export const ARTCOOL_MODELS = ["S3-Q24K2RPA"]
-export const ARTCOOL_OFF = 5
+export const HALF12_MODELS = []
+export const ARTCOOL_MODELS = []
+export const ARTCOOL_OFF = 0
 export const WASHTOWER_MODELS = ["WT1410NHB", "WT2520NHEGR"]
-export const EXCLUDED_PROMO_MODELS = ["F2515NREG"]
+export const EXCLUDED_PROMO_MODELS = []
 
 export const DOUBLE_MATCH = {
-  gift: '65" LG UHD AI TV',
-  giftModel: "65NU865BPSA",
-  worth: 3499,
-  limit: 180,
-  installDeadline: "2026-12-15",
-  models: ["F2520SNEKR", "TX2522AT9GR", "S3-Q24K2RPA"],
-  introMonths: 9,
-  percentOff: 50,
+  gift: "",
+  giftModel: "",
+  worth: 0,
+  limit: 0,
+  installDeadline: "",
+  models: [],
+  introMonths: 0,
+  percentOff: 0,
 }
 
-const BASIC = {
-  promoType: "50_PERCENT_9M",
+// Working mapping only. The leaflet pairs durations but does not name the contract term.
+// Flagged for confirmation before publishing.
+export const INTRO_MONTHS = {
+  water: { 60: 8, 84: 12 },
+  air: { 60: 6, 84: 8 },
+  "GC-B257KLJR": { 60: 8, 84: 12 },
+  WT2520NHEGR: { 60: 6, 84: 8 },
+  WT1410NHB: { 60: 6, 84: 8 },
+  FX1411R5WR: { 60: 6, 84: 8 },
+}
+
+export const ADDITIONAL_DISCOUNT = {
+  additionalDiscountAmount: 10,
+  additionalDiscountDuration: null,
+  newCustomerMinimumQuantity: 2,
+  existingCustomerMinimumQuantity: 1,
+  qualifyingProductRules: "confirmed-stacking-models-only",
+}
+
+const AC_MODELS = ["S3-Q09JAYPP", "S3-Q12JAYPP", "S3-Q18KAYPA", "S3-Q24KLYPA", "S3-Q120AGZB", "S3-Q2412GZC"]
+
+export const STACKING_MODELS = [...AC_MODELS, "32LX6BDGA"]
+
+const BASIC_TV = {
+  promoType: "INTRO_50",
   percentOff: 50,
   introMonths: 9,
   badge: "50% OFF (First 9 Mths)",
   kind: "ohsem",
-  note: "Ongoing basic promotion for the first 9 months, then the normal monthly price.",
+  note: "Television offer: 50% off for the first 9 months, then the normal monthly price. The additional RM10 discount is not taken from this half-price rate.",
+  allowPromotionStacking: false,
+  additionalDiscountEligible: false,
 }
 
-const HALF12 = {
-  promoType: "50_PERCENT_12M",
-  percentOff: 50,
-  introMonths: 12,
-  badge: "50% OFF (First 12 Mths)",
-  kind: "half12",
-  note: "November offer: 50% off for the first 12 months, then the normal monthly price. Not combined with the basic 9-month offer.",
+function row(tenure, care, cycle, promoPrice, normalPrice, extra = {}) {
+  return { tenure, care, cycle, promoPrice, normalPrice, ...extra }
 }
 
-const REBATE20 = {
-  promoType: "CASH_REBATE",
-  rebate: 20,
-  badge: "RM20 OFF Monthly",
-  kind: "rebate20",
-  note: "November offer: RM20 off the normal monthly price for the contract. Not combined with the basic 9-month offer.",
+function intro(model, group, tenure, care, cycle, promoPrice, normalPrice) {
+  const months = INTRO_MONTHS[model]?.[tenure] ?? INTRO_MONTHS[group]?.[tenure] ?? 6
+  return row(tenure, care, cycle, promoPrice, normalPrice, {
+    promoType: "INTRO_88",
+    kind: "intro88",
+    introMonths: months,
+    allowPromotionStacking: false,
+  })
 }
 
-const RM5 = {
-  promoType: "RAC_REBATE",
-  rebate: 5,
-  badge: "RM5 OFF Monthly",
-  kind: "artcool",
-  note: "November offer: RM5 off the normal monthly price. Not combined with the basic 9-month offer.",
+function full(tenure, care, cycle, promoPrice, normalPrice) {
+  return row(tenure, care, cycle, promoPrice, normalPrice, {
+    promoType: "FULL_TERM",
+    kind: "fullterm",
+    introMonths: null,
+    flat: true,
+    allowPromotionStacking: false,
+  })
 }
 
-// Plan filters use the normal price already stored on the product. Promo prices are calculated from that.
-const NOVEMBER_OFFERS = [
-  { ...HALF12, models: ["WD516AN", "WD518AN"], tenures: [60, 84], cares: ["self", "combined", "visit"], cycles: [6] },
-  { ...HALF12, models: ["F2515RNTKAR", "FX1411R5WR", "TX2522AT9GR"], tenures: [60, 84], cares: ["combined", "visit"], cycles: [6] },
-  { ...HALF12, models: ["GC-B257KLJR", "GXJB18JBQRC"], tenures: [60, 84], cares: ["visit"], cycles: [12, 24] },
-  { ...REBATE20, models: ["F2520SNEKR"], tenures: [60, 84], cares: ["combined", "visit"], cycles: [6] },
-  { ...REBATE20, models: ["FV1450S2W"], tenures: [60], cares: ["combined", "visit"], cycles: [6] },
-  { ...RM5, models: ["S3-Q24K2RPA"], tenures: [60], cares: ["visit"], cycles: [6, 12] },
-  { ...RM5, models: ["55QNED87BSA", "65QNED87BSA"], tenures: [60], cares: ["none"] },
-]
+function ac(tenure, cycle, normalPrice, promoPrice, stackedPrice) {
+  return row(tenure, "visit", cycle, promoPrice, normalPrice, {
+    promoType: "FULL_TERM",
+    kind: "earlywave",
+    introMonths: null,
+    flat: true,
+    stackedPrice,
+    allowPromotionStacking: true,
+    additionalDiscountEligible: true,
+    promotionName: "Early Wave",
+  })
+}
+
+const PLANS = {
+  WD516AN: [
+    intro("WD516AN", "water", 60, "self", null, 12, 100),
+    intro("WD516AN", "water", 60, "visit", 6, 14, 120),
+    intro("WD516AN", "water", 60, "combined", null, 13, 110),
+    intro("WD516AN", "water", 84, "self", null, 8, 70),
+    intro("WD516AN", "water", 84, "visit", 6, 11, 90),
+    intro("WD516AN", "water", 84, "combined", null, 10, 80),
+  ],
+  WD518AN: [
+    intro("WD518AN", "water", 60, "self", null, 12, 100),
+    intro("WD518AN", "water", 60, "visit", 6, 14, 120),
+    intro("WD518AN", "water", 60, "combined", null, 13, 110),
+    intro("WD518AN", "water", 84, "self", null, 8, 70),
+    intro("WD518AN", "water", 84, "visit", 6, 11, 90),
+    intro("WD518AN", "water", 84, "combined", null, 10, 80),
+  ],
+  WU525BS: [
+    intro("WU525BS", "water", 60, "self", null, 17, 140),
+    intro("WU525BS", "water", 60, "visit", 6, 19, 160),
+    intro("WU525BS", "water", 60, "combined", null, 18, 150),
+    intro("WU525BS", "water", 84, "self", null, 13, 110),
+    intro("WU525BS", "water", 84, "visit", 6, 16, 130),
+    intro("WU525BS", "water", 84, "combined", null, 14, 120),
+  ],
+  AS10GDBY0: [
+    intro("AS10GDBY0", "air", 60, "self", null, 16, 135),
+    intro("AS10GDBY0", "air", 60, "visit", 12, 19, 155),
+    intro("AS10GDBY0", "air", 84, "self", null, 13, 105),
+    intro("AS10GDBY0", "air", 84, "visit", 12, 15, 125),
+  ],
+  AS65GDBY0: [
+    intro("AS65GDBY0", "air", 60, "self", null, 13, 105),
+    intro("AS65GDBY0", "air", 60, "visit", 12, 15, 125),
+    intro("AS65GDBY0", "air", 84, "self", null, 9, 75),
+    intro("AS65GDBY0", "air", 84, "visit", 12, 11, 95),
+  ],
+  AS55GGSYO: [
+    intro("AS55GGSYO", "air", 60, "self", null, 12, 100),
+    intro("AS55GGSYO", "air", 60, "visit", 12, 14, 120),
+    intro("AS55GGSYO", "air", 84, "self", null, 8, 70),
+    intro("AS55GGSYO", "air", 84, "visit", 12, 11, 90),
+  ],
+  AS30GGW10: [
+    intro("AS30GGW10", "air", 60, "self", null, 7, 60),
+    intro("AS30GGW10", "air", 60, "visit", 12, 8, 70),
+    intro("AS30GGW10", "air", 84, "self", null, 5, 40),
+    intro("AS30GGW10", "air", 84, "visit", 12, 6, 50),
+  ],
+  AS25GCBZO: [
+    intro("AS25GCBZO", "air", 60, "self", null, 12, 100),
+    intro("AS25GCBZO", "air", 60, "visit", 12, 14, 120),
+    intro("AS25GCBZO", "air", 84, "self", null, 8, 70),
+    intro("AS25GCBZO", "air", 84, "visit", 12, 11, 90),
+  ],
+  AS60GHBTO: [
+    intro("AS60GHBTO", "air", 60, "self", null, 10, 85),
+    intro("AS60GHBTO", "air", 60, "visit", 12, 13, 105),
+    intro("AS60GHBTO", "air", 84, "self", null, 7, 55),
+    intro("AS60GHBTO", "air", 84, "visit", 12, 9, 75),
+  ],
+  AS60GLSG0: [
+    intro("AS60GLSG0", "air", 60, "self", null, 11, 90),
+    intro("AS60GLSG0", "air", 60, "visit", 12, 13, 110),
+    intro("AS60GLSG0", "air", 84, "self", null, 7, 60),
+    intro("AS60GLSG0", "air", 84, "visit", 12, 10, 80),
+  ],
+  "GC-J257SQNW": [
+    intro("GC-J257SQNW", null, 60, "visit", 12, 18, 153),
+    intro("GC-J257SQNW", null, 60, "visit", 24, 16, 133),
+  ],
+  "GN-F452PQAK": [
+    intro("GN-F452PQAK", null, 60, "visit", 12, 12, 100),
+    intro("GN-F452PQAK", null, 60, "visit", 24, 10, 80),
+  ],
+  "GC-B257KLJR": [
+    intro("GC-B257KLJR", null, 60, "visit", 12, 15, 125),
+    intro("GC-B257KLJR", null, 60, "visit", 24, 13, 105),
+    intro("GC-B257KLJR", null, 84, "visit", 12, 13, 105),
+    intro("GC-B257KLJR", null, 84, "visit", 24, 10, 85),
+  ],
+  GXJB18JBQRC: [
+    full(60, "visit", 12, 126, 140),
+    full(60, "visit", 24, 106, 120),
+    full(84, "visit", 12, 106, 120),
+    full(84, "visit", 24, 86, 100),
+  ],
+  GXJB18HBGVR: [
+    full(60, "visit", 12, 135, 149),
+    full(60, "visit", 24, 115, 129),
+    full(84, "visit", 12, 115, 129),
+    full(84, "visit", 24, 95, 109),
+  ],
+  WT2520NHEGR: [
+    intro("WT2520NHEGR", null, 60, "visit", 6, 34, 280),
+    intro("WT2520NHEGR", null, 60, "combined", null, 32, 270),
+    intro("WT2520NHEGR", null, 84, "visit", 6, 31, 260),
+    intro("WT2520NHEGR", null, 84, "combined", null, 30, 250),
+  ],
+  WT1410NHB: [
+    // 5-year normals on the site are 220 / 210. The brief lists 199 / 189. Left unchanged and flagged.
+    intro("WT1410NHB", null, 60, "visit", 6, 24, null),
+    intro("WT1410NHB", null, 60, "combined", null, 23, null),
+    intro("WT1410NHB", null, 84, "visit", 6, 21, 179),
+    intro("WT1410NHB", null, 84, "combined", null, 20, 169),
+  ],
+  FX1411R5WR: [
+    intro("FX1411R5WR", null, 60, "visit", 6, 14, 115),
+    intro("FX1411R5WR", null, 60, "combined", null, 11, 95),
+    intro("FX1411R5WR", null, 84, "visit", 6, 11, 95),
+    intro("FX1411R5WR", null, 84, "combined", null, 9, 75),
+  ],
+  RX10VHP3WR: [
+    intro("RX10VHP3WR", null, 60, "visit", 6, 17, 140),
+    intro("RX10VHP3WR", null, 60, "combined", null, 16, 130),
+  ],
+  RX10VHP3KR: [
+    intro("RX10VHP3KR", null, 60, "visit", 6, 17, 140),
+    intro("RX10VHP3KR", null, 60, "combined", null, 16, 130),
+  ],
+  F2515RNTKAR: [
+    full(60, "visit", 6, 120, 140),
+    full(60, "combined", null, 110, 130),
+    full(84, "visit", 6, 100, 120),
+    full(84, "combined", null, 90, 110),
+  ],
+  FX1412S5GR: [
+    full(60, "visit", 6, 90, 110),
+    full(60, "combined", null, 70, 90),
+    full(84, "visit", 6, 76, 90),
+    full(84, "combined", null, 56, 70),
+  ],
+  "S3-Q09JAYPP": [ac(60, 6, 100, 95, 85), ac(60, 12, 80, 75, 65)],
+  "S3-Q12JAYPP": [ac(60, 6, 110, 105, 95), ac(60, 12, 90, 85, 75)],
+  "S3-Q18KAYPA": [ac(60, 6, 130, 125, 115), ac(60, 12, 110, 105, 95)],
+  "S3-Q24KLYPA": [ac(60, 6, 140, 135, 125), ac(60, 12, 120, 115, 105)],
+  "S3-Q120AGZB": [ac(60, 6, 115, 110, 100), ac(60, 12, 95, 90, 80)],
+  "S3-Q2412GZC": [ac(60, 6, 145, 140, 130), ac(60, 12, 125, 120, 110)],
+  "32LX6BDGA": [
+    row(60, "none", null, 119, 129, {
+      promoType: "FIXED_MONTHLY",
+      kind: "stanby",
+      introMonths: null,
+      flat: true,
+      stackedPrice: 109,
+      allowPromotionStacking: true,
+      additionalDiscountEligible: true,
+      promotionDuration: null,
+    }),
+  ],
+}
+
+const ALIASES = {
+  AS55GGSY0: "AS55GGSYO",
+  AS25GCBZ0: "AS25GCBZO",
+  AS60GHBT0: "AS60GHBTO",
+}
 
 export function compactCode(value) {
   return String(value ?? "")
@@ -110,8 +302,8 @@ export function isListedModel(list, product) {
   return list.some((item) => codes.some((code) => code === compactCode(item) || code.startsWith(compactCode(item))))
 }
 
-export function isArtcoolModel(product) {
-  return isListedModel(ARTCOOL_MODELS, product)
+export function isArtcoolModel() {
+  return false
 }
 
 export function isWashTower(product) {
@@ -125,8 +317,8 @@ export function isStandaloneLaundry(product) {
   return product.type === "dryer" || product.type === "washer"
 }
 
-export function isDoubleMatchModel(product) {
-  return isListedModel(DOUBLE_MATCH.models, product)
+export function isDoubleMatchModel() {
+  return false
 }
 
 function codesOf(product, plan) {
@@ -145,46 +337,76 @@ function codesOf(product, plan) {
   return [...codes]
 }
 
-function matchesModels(models, codes) {
-  return models.some((item) => {
-    const want = compactCode(item)
-    return codes.some((code) => code === want || code.startsWith(want))
-  })
-}
-
-function offerMatches(offer, product, plan) {
+function planKey(product, plan) {
   const codes = codesOf(product, plan)
-  if (!matchesModels(offer.models, codes)) return false
-  if (matchesModels(EXCLUDED_PROMO_MODELS, codes)) return false
-  if (plan?.tenure != null && offer.tenures && !offer.tenures.includes(Number(plan.tenure))) return false
-  if (plan?.care && offer.cares && !offer.cares.includes(plan.care)) return false
-  if (plan?.cycle != null && offer.cycles && !offer.cycles.includes(Number(plan.cycle))) return false
-  return true
+  for (const code of codes) {
+    for (const [model, key] of Object.entries(ALIASES)) {
+      if (code === compactCode(model) || code.startsWith(compactCode(model))) return key
+    }
+    for (const model of Object.keys(PLANS)) {
+      if (code === compactCode(model) || code.startsWith(compactCode(model))) return model
+    }
+  }
+  const model = product?.model
+  return ALIASES[model] || model
 }
 
-export function giftForProduct(product, date = new Date()) {
-  if (!campaignActive(date) || !isDoubleMatchModel(product)) return null
-  return {
-    title: DOUBLE_MATCH.gift,
-    limit: DOUBLE_MATCH.limit,
-    introMonths: DOUBLE_MATCH.introMonths,
-    percentOff: DOUBLE_MATCH.percentOff,
-  }
+function isTelevision(product) {
+  return product?.category === "TVs" || product?.type === "tv"
+}
+
+function matchPlan(rows, plan) {
+  if (!rows?.length) return null
+  if (plan?.tenure == null && !plan?.care) return rows[0]
+  return (
+    rows.find((item) => {
+      if (plan.tenure != null && Number(item.tenure) !== Number(plan.tenure)) return false
+      if (plan.care && item.care !== plan.care) return false
+      if (item.cycle != null && plan.cycle != null && Number(item.cycle) !== Number(plan.cycle)) return false
+      return true
+    }) ?? null
+  )
+}
+
+export function giftForProduct() {
+  return null
 }
 
 export function evaluateProductPricing(product, plan = {}, date = new Date()) {
-  const codes = codesOf(product, plan)
-  if (matchesModels(EXCLUDED_PROMO_MODELS, codes)) return null
-  if (campaignActive(date)) {
-    const special = NOVEMBER_OFFERS.find((offer) => offerMatches(offer, product, plan))
-    if (special) return special
+  if (!product) return null
+  if (isTelevision(product) && product.model !== "32LX6BDGA" && product.category !== "Lifestyle Screens") {
+    return BASIC_TV
   }
-  return BASIC
+  if (!campaignActive(date)) return null
+  const key = planKey(product, plan)
+  const rows = PLANS[key]
+  if (!rows) return null
+  const matched = matchPlan(rows, plan)
+  if (!matched) return null
+  const badge =
+    matched.kind === "intro88"
+      ? `88% OFF (First ${matched.introMonths} Mths)`
+      : matched.kind === "earlywave"
+        ? "Early Wave RM5 OFF"
+        : matched.kind === "stanby"
+          ? "RM119/mth"
+          : `RM${matched.promoPrice}/mth`
+  return {
+    ...matched,
+    badge,
+    note: badge,
+    additionalDiscountAmount: ADDITIONAL_DISCOUNT.additionalDiscountAmount,
+    additionalDiscountDuration: ADDITIONAL_DISCOUNT.additionalDiscountDuration,
+    newCustomerMinimumQuantity: ADDITIONAL_DISCOUNT.newCustomerMinimumQuantity,
+    existingCustomerMinimumQuantity: ADDITIONAL_DISCOUNT.existingCustomerMinimumQuantity,
+    additionalDiscountEligible: Boolean(matched.additionalDiscountEligible),
+    allowPromotionStacking: Boolean(matched.allowPromotionStacking),
+  }
 }
 
 export function toPromo(product, evaluation = evaluateProductPricing(product), date = new Date()) {
   if (!evaluation || evaluation.kind === "none") return null
-  const november = campaignActive(date) && evaluation.kind !== "ohsem"
+  const q1 = campaignActive(date) && evaluation.kind !== "ohsem"
   const base = {
     scope: product?.model || evaluation.promoType,
     kind: evaluation.kind,
@@ -192,14 +414,24 @@ export function toPromo(product, evaluation = evaluateProductPricing(product), d
     badge: evaluation.badge,
     title: evaluation.note || evaluation.badge,
     detail: evaluation.note || evaluation.badge,
-    extraOff: evaluation.rebate ?? 0,
+    extraOff: evaluation.kind === "earlywave" ? 5 : 0,
     percentOff: evaluation.percentOff ?? 0,
     introMonths: evaluation.introMonths || null,
-    start: november ? NOV_WIN.start : null,
-    end: november ? NOV_WIN.end : null,
+    promoPrice: evaluation.promoPrice ?? null,
+    afterPrice: evaluation.normalPrice ?? null,
+    flat: Boolean(evaluation.flat),
+    stackedPrice: evaluation.stackedPrice ?? null,
+    allowPromotionStacking: Boolean(evaluation.allowPromotionStacking),
+    additionalDiscountEligible: Boolean(evaluation.additionalDiscountEligible),
+    start: q1 ? Q1_WIN.start : null,
+    end: q1 ? Q1_WIN.end : null,
     qualifiesForFreeTV: false,
   }
-  if (evaluation.rebate) return { ...base, type: "amount_off", extraOff: evaluation.rebate }
   if (evaluation.percentOff) return { ...base, type: "intro_percent", introMonths: evaluation.introMonths, percentOff: evaluation.percentOff }
+  if (evaluation.promoPrice != null) return { ...base, type: "promo_price" }
   return base
+}
+
+export function q1PlanRows() {
+  return PLANS
 }

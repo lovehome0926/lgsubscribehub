@@ -1,5 +1,5 @@
 import { allListings, applyPromo, dealForListing, findProduct, giftForProduct, promoForProduct, promoKind } from "../data/catalog"
-import { AIR_COMBO_MODELS, WASHTOWER_RATES, isWashTower } from "../data/promoConfig"
+import { WASHTOWER_RATES } from "../data/promoConfig"
 import { whatsappHref } from "../config"
 import { useLang } from "../i18n/LanguageProvider"
 
@@ -163,9 +163,7 @@ export default function Promotions() {
         const cards = listings.filter(
           (item) =>
             section.categories.includes(item.product.category) &&
-            isThisMonthSpecial(item.product) &&
-            !isWashTower(item.product) &&
-            !AIR_COMBO_MODELS.includes(item.product.model),
+            isThisMonthSpecial(item.product),
         )
         if (!cards.length) return null
         return (

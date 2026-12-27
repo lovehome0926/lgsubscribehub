@@ -339,12 +339,6 @@ function PlanConfigurator({ product, spec, specModel, payMode, setPayMode, subsc
             ) : activePromo ? (
               <p className="mt-2 text-xs leading-5 text-gray-500">{theme?.detail || t("pdp.tnc")}</p>
             ) : null}
-            {activePromo?.kind === "aircombo" ? (
-              <p className="mt-2 text-xs leading-5 text-gray-500">
-                {t("pdp.airComboNote")}{" "}
-                <a href="/promotions/" className="font-semibold text-lg-red hover:text-lg-red-dark">{t("pdp.airComboLink")}</a>
-              </p>
-            ) : null}
           </div>
         ) : price.kind === "outright" && price.amount != null ? (
           <div className="mt-2">
@@ -641,6 +635,11 @@ export default function ProductDetail({ product, onBack, initialSpecId, initialC
             {payMode === "subscribe" && activePromo ? (
               <div className="mt-4">
                 <PromoBadge promo={activePromo} />
+                {activePromo.allowPromotionStacking && activePromo.stackedPrice != null ? (
+                  <p className="mt-2 text-xs leading-5 text-lg-muted">
+                    {t("pdp.stackNote", { price: activePromo.stackedPrice, standard: activePromo.promoPrice })}
+                  </p>
+                ) : null}
               </div>
             ) : null}
 

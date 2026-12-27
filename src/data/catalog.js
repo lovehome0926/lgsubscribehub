@@ -3,13 +3,22 @@ import { EXTRA_PRODUCTS, OCTOBER_PROMOS, patchProducts } from "./campaign.js"
 import { evaluateProductPricing, giftForProduct, pricesActive, toPromo } from "./promoConfig.js"
 import { PROMOS as SHEET_PROMOS } from "./promos.js"
 import { LOCAL_PRODUCT_IMAGES } from "./localProductImages.js"
+import { LOCAL_SITE_MEDIA } from "./localSiteMedia.js"
 
 function localProductImage(src) {
   return (src && LOCAL_PRODUCT_IMAGES[src]) || src
 }
 
+function localSiteMedia(src) {
+  return (src && LOCAL_SITE_MEDIA[src]) || src
+}
+
 function localStories(stories) {
-  return (stories || []).map((story) => ({ ...story, poster: localProductImage(story.poster) }))
+  return (stories || []).map((story) => ({
+    ...story,
+    poster: localProductImage(story.poster),
+    video: localSiteMedia(story.video),
+  }))
 }
 
 function localizeProductImages(product) {
@@ -77,15 +86,15 @@ export const LOGO = `${CDN}/lge/common/logo/logo-lg-100-44.svg`
 export const SUB_LOGO = `${CDN}/channel/wcms/my/lg-subscribe/images/LG-Subscribe-Logo.png`
 
 export const IMG = {
-  heroOnline: `${CDN}/channel/wcms/my/lg-subscribe/images/LG-Subscribe-Online-Store-Launch-Microsite-Hero-Banner-D.jpg`,
-  heroSubscribe: `${CDN}/channel/wcms/my/lg-subscribe/images/lg-subscribe-2025-banner-D.jpg`,
-  cardFamily: `${CDN}/channel/wcms/my/lg-subscribe/images/card_img01.jpg`,
-  cardHome: `${CDN}/channel/wcms/my/lg-subscribe/images/card_img02.jpg`,
-  cardAir: `${CDN}/channel/wcms/my/lg-subscribe/images/img_airpurifier04.jpg`,
-  selfCare: `${CDN}/channel/wcms/my/2025-hs-contents/common/subscribe-feature-card/my/feature/thumbnail/lg-subscribe-2025-feature-self-care-water-purifiers-thumbnail.jpg`,
-  waterLifestyle: `${CDN}/channel/wcms/my/images/puricare/wd518an_albrlml_eaml_my_c/gallery/WD518AN-DZ-11.jpg`,
-  hygiene: `${CDN}/channel/wcms/my/images/HA-Puricare-ATOM-V-05-05-Hygiene-desktop.mp4`,
-  hygienePoster: `${CDN}/channel/wcms/my/images/HA-Puricare-ATOM-V-05-05-Hygiene-desktop(thumbnail).jpg`,
+  heroOnline: localSiteMedia(`${CDN}/channel/wcms/my/lg-subscribe/images/LG-Subscribe-Online-Store-Launch-Microsite-Hero-Banner-D.jpg`),
+  heroSubscribe: localSiteMedia(`${CDN}/channel/wcms/my/lg-subscribe/images/lg-subscribe-2025-banner-D.jpg`),
+  cardFamily: localSiteMedia(`${CDN}/channel/wcms/my/lg-subscribe/images/card_img01.jpg`),
+  cardHome: localSiteMedia(`${CDN}/channel/wcms/my/lg-subscribe/images/card_img02.jpg`),
+  cardAir: localSiteMedia(`${CDN}/channel/wcms/my/lg-subscribe/images/img_airpurifier04.jpg`),
+  selfCare: localSiteMedia(`${CDN}/channel/wcms/my/2025-hs-contents/common/subscribe-feature-card/my/feature/thumbnail/lg-subscribe-2025-feature-self-care-water-purifiers-thumbnail.jpg`),
+  waterLifestyle: localSiteMedia(`${CDN}/channel/wcms/my/images/puricare/wd518an_albrlml_eaml_my_c/gallery/WD518AN-DZ-11.jpg`),
+  hygiene: localSiteMedia(`${CDN}/channel/wcms/my/images/HA-Puricare-ATOM-V-05-05-Hygiene-desktop.mp4`),
+  hygienePoster: localSiteMedia(`${CDN}/channel/wcms/my/images/HA-Puricare-ATOM-V-05-05-Hygiene-desktop(thumbnail).jpg`),
 }
 
 // Shopfront grouping. `categories` holds the fine-grained values found on each product.

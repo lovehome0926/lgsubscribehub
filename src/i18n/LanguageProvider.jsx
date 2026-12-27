@@ -91,8 +91,7 @@ export function useLang() {
   return ctx
 }
 
-const DEFAULT_OG =
-  "https://www.lg.com/content/dam/channel/wcms/my/lg-subscribe/images/LG-Subscribe-Online-Store-Launch-Microsite-Hero-Banner-D.jpg"
+const DEFAULT_OG = "https://lgsubscribehub.com.my/media/hosted/355115862e50a78a.webp"
 
 function pageUrl(path) {
   const clean = !path || path === "/" ? "/" : path

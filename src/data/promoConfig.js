@@ -70,6 +70,7 @@ export const INTRO_MONTHS = {
   WT2520NHEGR: { 60: 6, 84: 8 },
   WT1410NHB: { 60: 6, 84: 8 },
   FX1411R5WR: { 60: 6, 84: 8 },
+  "GC-G22FFQAB": { 60: 6 },
 }
 
 export const ADDITIONAL_DISCOUNT = {
@@ -225,6 +226,10 @@ const PLANS = {
     full(84, "visit", 12, 115, 129),
     full(84, "visit", 24, 95, 109),
   ],
+  "GC-G22FFQAB": [
+    intro("GC-G22FFQAB", null, 60, "visit", 12, 22, 180),
+    intro("GC-G22FFQAB", null, 60, "visit", 24, 19, 160),
+  ],
   WT2520NHEGR: [
     intro("WT2520NHEGR", null, 60, "visit", 6, 34, 280),
     intro("WT2520NHEGR", null, 60, "combined", null, 32, 270),
@@ -270,7 +275,7 @@ const PLANS = {
   "S3-Q120AGZB": [ac(60, 6, 115, 110, 100), ac(60, 12, 95, 90, 80)],
   "S3-Q2412GZC": [ac(60, 6, 145, 140, 130), ac(60, 12, 125, 120, 110)],
   "32LX6BDGA": [
-    row(60, "none", null, 119, 129, {
+    row(60, "visit", 24, 119, 129, {
       promoType: "FIXED_MONTHLY",
       kind: "stanby",
       introMonths: null,

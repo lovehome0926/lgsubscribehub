@@ -31,6 +31,17 @@ const hbgvrGallery = [
   "/products/GXJB18HBGVR-07.webp",
 ]
 
+const g22Gallery = [
+  "/products/GC-G22FFQAB-01.webp",
+  "/products/GC-G22FFQAB-02.webp",
+  "/products/GC-G22FFQAB-03.webp",
+  "/products/GC-G22FFQAB-04.webp",
+  "/products/GC-G22FFQAB-05.webp",
+  "/products/GC-G22FFQAB-06.webp",
+  "/products/GC-G22FFQAB-07.webp",
+  "/products/GC-G22FFQAB-08.webp",
+]
+
 function productRecord({ id, type, sku, name, shortName, model, category, specId, specLabel, colorName, hex, gallery, detail, pricing, url, hasCare }) {
   const image = gallery[0] || ""
   return {
@@ -330,8 +341,134 @@ export const LX6BDGA = productRecord({
   gallery: lxGallery,
   detail: lxDetail,
   url: "https://www.lg.com/my/lifestyle-screens/StanbyME/32lx6bdga/",
-  hasCare: false,
+  hasCare: true,
   pricing: {
-    60: { none: 129 },
+    60: { visit: { 6: null, 12: null, 24: 129 } },
+  },
+})
+
+const g22Detail = {
+  tagline: "508L French Door fridge with Black Glass InstaView, UVnano water and LG ThinQ™.",
+  quickFeatures: [
+    { title: "Black Glass InstaView", copy: "Knock twice to see inside with Black Glass InstaView." },
+    { title: "UVnano™ Water Dispenser", copy: "Help keep the nozzle clean with the UVnano™ Water Dispenser." },
+    { title: "LG ThinQ™", copy: "Remotely control the fridge and enjoy a smarter life with LG ThinQ™." },
+    { title: "Inverter Linear Compressor", copy: "Inverter Linear Compressor is whisper-quiet and built to last, providing up to a 10-year parts warranty." },
+    { title: "508L French Door", copy: "The official LG page lists this model as a 508L French Door fridge in Essence Matte Black." },
+    { title: "Cube and crushed ice", copy: "The ice and water dispenser serves cube and crushed ice. No plumbing is required." },
+  ],
+  stories: [
+    {
+      title: "Modern Flat Door",
+      copy: "The flat door and pocket handle effortlessly modernize and add a touch of elegance to your kitchen.",
+      poster: "/products/GC-G22FFQAB-f1.webp",
+      video: null,
+    },
+    {
+      title: "Black Glass InstaView",
+      copy: "Knock twice on the newly designed Black Glass InstaView™ door and it lets you see inside without opening the door.",
+      poster: "/products/GC-G22FFQAB-f2.webp",
+      video: null,
+    },
+    {
+      title: "UVnano™",
+      copy: "Enjoy pure water every time with UV technology, which eliminates 99.99% of bacteria.",
+      poster: "/products/GC-G22FFQAB-f3.webp",
+      video: null,
+    },
+    {
+      title: "LinearCooling™",
+      copy: "LinearCooling™ reduces temperature fluctuations to within ±0.5℃ and helps keep produce at peak freshness.",
+      poster: "/products/GC-G22FFQAB-f4.webp",
+      video: null,
+    },
+    {
+      title: "DoorCooling+™",
+      copy: "DoorCooling+™ air vents located at the front of the fridge keep drinks colder and food fresher.",
+      poster: "/products/GC-G22FFQAB-f5.webp",
+      video: null,
+    },
+    {
+      title: "Hygiene Fresh+",
+      copy: "Hygiene Fresh+ uses a carbon filtration system to keep the inside of your fridge odor-free, clean, and fresh.",
+      poster: g22Gallery[3],
+      video: null,
+    },
+    {
+      title: "LG ThinQ™",
+      copy: "Manage your refrigerator easily and receive the latest alerts from anywhere with the LG ThinQ™ app.",
+      poster: "/products/GC-G22FFQAB-f6.webp",
+      video: null,
+    },
+    {
+      title: "Inverter Linear Compressor",
+      copy: "The LG Inverter Linear Compressor™ maintains ideal temperatures efficiently and quickly, with a 10-year warranty on compressor parts.",
+      poster: "/products/GC-G22FFQAB-f7.webp",
+      video: null,
+    },
+    {
+      title: "Slim SpacePlus™ Ice System",
+      copy: "The official LG page lists the Slim SpacePlus™ Ice System on this fridge.",
+      poster: "/products/GC-G22FFQAB-f8.webp",
+      video: null,
+    },
+  ],
+  facts: [
+    { label: "Product Type", value: "Multi Door" },
+    { label: "Model", value: "GC-G22FFQAB" },
+    { label: "Capacity", value: "508L" },
+    { label: "CONTROL & DISPLAY - Door alarm", value: "Yes" },
+    { label: "Internal LED Display", value: "Button-88-white" },
+    { label: "Express Freeze", value: "Yes" },
+    { label: "DIMENSIONS & WEIGHT - Packing Weight (kg)", value: "136" },
+    { label: "Product Weight (kg)", value: "126" },
+    { label: "Product Dimension (WxHxD, mm)", value: "835 x 1787 x 730" },
+    { label: "FEATURES - Door Cooling+", value: "Yes" },
+    { label: "Door-in-Door", value: "No" },
+    { label: "LINEAR Cooling", value: "Yes" },
+    { label: "InstaView", value: "Yes" },
+    { label: "ICE & WATER SYSTEM - Ice Maker_Manual", value: "No" },
+    { label: "Plumbing", value: "No plumbing required" },
+    { label: "Ice & Water Dispenser", value: "Cube & Crushed Ice" },
+    { label: "Automatic Ice Maker", value: "Yes (Slim Spaceplus)" },
+    { label: "MATERIAL & FINISH - Door (Material)", value: "VCM" },
+    { label: "Finish (Door)", value: "Essence Matte Black" },
+    { label: "Flat Metal Duct (Metal Fresh)", value: "R Metal" },
+    { label: "Handle Type", value: "No" },
+    { label: "PERFORMANCE - Compressor Type", value: "Smart Inverter Compressor (BLDC)" },
+    { label: "Energy Consumption (kWh/Year)", value: "682" },
+    { label: "REFRIGERATOR COMPARTMENT - Door Basket_Transparent", value: "5" },
+    { label: "Refrigerator Light", value: "Top LED" },
+    { label: "Shelf_Tempered Glass", value: "2" },
+    { label: "Hygiene Fresh+", value: "Yes" },
+    { label: "Vegetable Box", value: "Yes (2)" },
+    { label: "Shelf_Folding", value: "1-step folding" },
+    { label: "SMART TECHNOLOGY - Smart Diagnosis", value: "Yes" },
+    { label: "ThinQ (Wi-Fi)", value: "Yes" },
+    { label: "FREEZER COMPARTMENT - Door Basket_Transparent", value: "No" },
+    { label: "Freezer Light", value: "Top LED" },
+    { label: "Shelf_Tempered Glass", value: "No" },
+    { label: "Drawer_Freezer", value: "6 / 2 Piece(Clear)" },
+  ],
+}
+
+export const G22FFQAB = productRecord({
+  id: "french-door-gc-g22ffqab",
+  type: "fridge",
+  sku: "GC-G22FFQAB",
+  name: "508L French Door Fridge with InstaView in Essence Matte Black Finish",
+  shortName: "508L French Door InstaView",
+  model: "GC-G22FFQAB",
+  category: "Refrigerators",
+  specId: "508L",
+  specLabel: "508L",
+  colorName: "Essence Matte Black",
+  hex: "#1A1A1A",
+  gallery: g22Gallery,
+  detail: g22Detail,
+  url: "https://www.lg.com/my/lg-subscribe/refrigerators/gc-g22ffqab/",
+  hasCare: true,
+  pricing: {
+    60: { visit: { 6: null, 12: 180, 24: 160 } },
   },
 })

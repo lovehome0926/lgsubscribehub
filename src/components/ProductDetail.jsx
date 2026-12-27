@@ -127,6 +127,7 @@ function PlanConfigurator({ product, spec, specModel, payMode, setPayMode, subsc
   const activePromo = price.planPromo ?? promo
   const theme = promoCopy(activePromo, t)
   const waterOutright = payMode === "outright" && product.type === "water"
+  const stanbyme = product.model === "32LX6BDGA"
   const perks = waterOutright
     ? [
         { Icon: Truck, label: t("pdp.perks.delivery") },
@@ -138,18 +139,26 @@ function PlanConfigurator({ product, spec, specModel, payMode, setPayMode, subsc
           { Icon: Truck, label: t("pdp.perks.delivery") },
           { Icon: ShieldCheck, label: t("pdp.perks.mfrWarranty") },
         ]
-      : [
-          { Icon: Truck, label: t("pdp.perks.delivery") },
-          { Icon: ShieldCheck, label: t("pdp.perks.zeroDeposit") },
-          { Icon: Zap, label: t("pdp.perks.warranty5") },
-        ]
+      : stanbyme
+        ? [
+            { Icon: Zap, label: t("pdp.perks.tenure5") },
+            { Icon: ShieldCheck, label: t("pdp.perks.warranty5") },
+            { Icon: Zap, label: t("pdp.perks.battery2y") },
+            { Icon: Truck, label: t("pdp.perks.delivery") },
+            { Icon: ShieldCheck, label: t("pdp.perks.zeroDeposit") },
+          ]
+        : [
+            { Icon: Truck, label: t("pdp.perks.delivery") },
+            { Icon: ShieldCheck, label: t("pdp.perks.zeroDeposit") },
+            { Icon: Zap, label: t("pdp.perks.warranty5") },
+          ]
   const gift = giftForProduct(product)
   const services = planCareOptions(product, spec, { payMode, tenure })
   const cycles = payMode === "subscribe" ? visitCycles(spec, tenure) : []
   const outrightReady = hasOutrightPrice(spec)
   const showPayModes = outrightReady
-  const showTenure = payMode === "subscribe" && subscribeYears.length > 0
-  const showService = services.length > 0 || payMode === "subscribe"
+  const showTenure = payMode === "subscribe" && subscribeYears.length > 0 && !stanbyme
+  const showService = (services.length > 0 || payMode === "subscribe") && !stanbyme
   let step = 0
 
   function serviceAmount(id) {
@@ -319,11 +328,11 @@ function PlanConfigurator({ product, spec, specModel, payMode, setPayMode, subsc
       </div>
       ) : null}
 
-      <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-lg">
+      <div className="rounded-2xl border border-gray-100 bg-white p-4 shadow-lg sm:p-5">
         <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-gray-400">{t("pdp.yourPlan")}</p>
         {price.kind === "subscribe" && price.now != null ? (
           <div className="mt-2">
-            <p className="text-[42px] font-bold leading-none tracking-tight text-[#A50034]">
+            <p className="text-[36px] font-bold leading-none tracking-tight text-[#A50034] sm:text-[42px]">
               RM {price.now}
               <span className="ml-1 text-base font-medium tracking-normal text-gray-400">/mth</span>
             </p>
@@ -340,6 +349,11 @@ function PlanConfigurator({ product, spec, specModel, payMode, setPayMode, subsc
             ) : activePromo ? (
               <p className="mt-2 text-xs leading-5 text-gray-500">{theme?.detail || t("pdp.tnc")}</p>
             ) : null}
+            {stanbyme && activePromo?.stackedPrice != null ? (
+              <p className="mt-3 text-sm font-bold leading-5 text-[#A50034] sm:text-base">
+                {t("pdp.eligiblePrice", { n: activePromo.stackedPrice })}
+              </p>
+            ) : null}
           </div>
         ) : price.kind === "outright" && price.amount != null ? (
           <div className="mt-2">
@@ -353,7 +367,7 @@ function PlanConfigurator({ product, spec, specModel, payMode, setPayMode, subsc
         ) : (
           <p className="mt-2 text-2xl font-bold tracking-tight text-gray-400">{t("pdp.tbc")}</p>
         )}
-        <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-gray-100 pt-4 text-[11px] font-medium text-gray-600">
+        <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2.5 border-t border-gray-100 pt-4 text-[11px] font-medium leading-4 text-gray-600 sm:text-xs">
           {perks.map(({ Icon, label }) => (
             <span key={label} className="inline-flex items-center gap-1.5">
               <Icon className="h-3.5 w-3.5 shrink-0 text-[#A50034]" />

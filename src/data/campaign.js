@@ -1,7 +1,7 @@
 // Product patches only. October prices live in promoConfig.evaluateProductPricing.
 import { AS60GLSG0 } from "./as60glsg0.js"
 import { FV1450S2W, FX1411R5WR, GXJB18JBQRC } from "./newModels.js"
-import { GXJB18HBGVR, LX6BDGA, TV2517DV3B } from "./q1Models.js"
+import { G22FFQAB, GXJB18HBGVR, LX6BDGA, TV2517DV3B } from "./q1Models.js"
 import { DIMENSION_FACTS } from "./dimensions.js"
 import { applyF2520Name, applyFx1412 } from "./fx1412.js"
 export { CAMPAIGN, campaignActive } from "./promoConfig.js"
@@ -24,7 +24,7 @@ export const DELISTED_MODELS = [
   "FV1450S2W",
 ]
 
-export const EXTRA_PRODUCTS = [FV1450S2W, FX1411R5WR, GXJB18JBQRC, AS60GLSG0, TV2517DV3B, GXJB18HBGVR, LX6BDGA]
+export const EXTRA_PRODUCTS = [FV1450S2W, FX1411R5WR, GXJB18JBQRC, AS60GLSG0, TV2517DV3B, GXJB18HBGVR, LX6BDGA, G22FFQAB]
 
 function withSubscribe(product, subscribe) {
   return {

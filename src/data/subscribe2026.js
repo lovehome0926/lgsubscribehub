@@ -8815,16 +8815,16 @@ export const PRODUCTS = [
         "id": "essence-white",
         "name": "Essence White",
         "hex": "#F7F7F5",
-        "image": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-01-10kg-front.jpg",
+        "image": "/products/RX10VHP3WR-01.webp",
         "gallery": [
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-01-10kg-front.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-02-10kg-frontopen.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-03-10kg-fronthighangle.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-04-10kg-knobdisplaydetail.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-05-10kg-top-drawer-open-detail.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-06-10kg-drum.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-07-10kg-left.jpg",
-          "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-08-10kg-lefthighangle.jpg"
+          "/products/RX10VHP3WR-01.webp",
+          "/products/RX10VHP3WR-02.webp",
+          "/products/RX10VHP3WR-03.webp",
+          "/products/RX10VHP3WR-04.webp",
+          "/products/RX10VHP3WR-05.webp",
+          "/products/RX10VHP3WR-06.webp",
+          "/products/RX10VHP3WR-07.webp",
+          "/products/RX10VHP3WR-08.webp"
         ],
         "model": "RX10VHP3WR",
         "specIds": [
@@ -8833,16 +8833,16 @@ export const PRODUCTS = [
         "variants": {
           "10kg": {
             "model": "RX10VHP3WR",
-            "image": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-01-10kg-front.jpg",
+            "image": "/products/RX10VHP3WR-01.webp",
             "gallery": [
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-01-10kg-front.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-02-10kg-frontopen.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-03-10kg-fronthighangle.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-04-10kg-knobdisplaydetail.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-05-10kg-top-drawer-open-detail.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-06-10kg-drum.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-07-10kg-left.jpg",
-              "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/gallery/2010x1334/dryer-vx-2026-rh10x75v2n-rx10vhp3wr-my-essencewhite-08-10kg-lefthighangle.jpg"
+              "/products/RX10VHP3WR-01.webp",
+              "/products/RX10VHP3WR-02.webp",
+              "/products/RX10VHP3WR-03.webp",
+              "/products/RX10VHP3WR-04.webp",
+              "/products/RX10VHP3WR-05.webp",
+              "/products/RX10VHP3WR-06.webp",
+              "/products/RX10VHP3WR-07.webp",
+              "/products/RX10VHP3WR-08.webp"
             ],
             "url": "https://www.lg.com/my/lg-subscribe/washer-dryers/rx10vhp3wr/lgsubscribe",
             "detail": {
@@ -8877,53 +8877,69 @@ export const PRODUCTS = [
                 {
                   "title": "Experience a new standard of laundry in energy class A+++-10%",
                   "copy": "With AI DUAL Inverter and great programming algorithms, energy consumption is significantly reduced.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-03-1-energy-efficiency-d.jpg",
+                  "poster": "/products/RX10VHP3WR-f1.webp",
                   "video": null
                 },
                 {
                   "title": "Cycles tailored to usage habits",
                   "copy": "Frequently used cycles are stored along with 13 default cycles, customized to users' individual drying habits.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-08-1-cycle-optimization.jpg",
+                  "poster": "/products/RX10VHP3WR-f2.webp",
                   "video": null
                 },
                 {
                   "title": "No manual cleaning required for the condenser",
                   "copy": "Automatically washes our the condenser giving you more time for other tasks.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-09-1-auto-cleaning-condenser.jpg",
+                  "poster": "/products/RX10VHP3WR-f3.webp",
                   "video": null
                 },
                 {
                   "title": "Wash and dry in sync",
                   "copy": "With Smart pairing, the washer can tell the dryer to select a compatible cycle, making it a great laundry hack.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-10-1-smart-pairing.jpg",
+                  "poster": "/products/RX10VHP3WR-f4.webp",
                   "video": null
                 },
                 {
                   "title": "Control your laundry anytime, anywhere",
                   "copy": "The LG ThinQ™ app allows you to connect with your dryer like never before. Start your load with just the tap of a button. Whether it's everyday maintenance or lager tasks, conveniently monitor your dryer's energy usage through the LG ThinQ™ app.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-11-2-1-remote-operation-d.jpg",
+                  "poster": "/products/RX10VHP3WR-f5.webp",
                   "video": null
                 },
                 {
                   "title": "AI-enhanced optimal drying",
                   "copy": "AI Dry optimizes drying by fabric type and load size, which can help save energy and time for efficient results with soft fabrics.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-05-2-ai-dry-d.jpg",
+                  "poster": "/products/RX10VHP3WR-f6.webp",
                   "video": null
                 },
                 {
                   "title": "Drying done in just 81 minutes",
                   "copy": "Enjoy 81-minute drying, powered by the DUAL Inverter Compressor.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-06-2-turbo-dry-d.jpg",
+                  "poster": "/products/RX10VHP3WR-f7.webp",
                   "video": null
                 },
                 {
                   "title": "Clothes get a deep clean, reducing the risk of allergies",
                   "copy": "Rest easy, knowing that Allergy Care reduces the live dust mites that can cause allergies.",
-                  "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-07-2-allergy-care-d.jpg",
+                  "poster": "/products/RX10VHP3WR-f8.webp",
                   "video": null
                 }
               ],
-              "facts": []
+              "facts": [
+                { "label": "Type", "value": "Condenser Dryer (Ventless)" },
+                { "label": "MATERIAL & FINISH - Body Color", "value": "Essence White" },
+                { "label": "CAPACITY - Max Dry Capacity(kg)", "value": "10.0" },
+                { "label": "DIMENSIONS & WEIGHTS - Product Dimensions (WxHxD mm)", "value": "600 x 850 x 660" },
+                { "label": "Product Depth with door open 90˚ (mm)", "value": "1140" },
+                { "label": "Weight (kg)", "value": "55" },
+                { "label": "Power supply", "value": "220-240 V~, 50 Hz" },
+                { "label": "FEATURES - DUAL Inverter Heat Pump", "value": "Yes" },
+                { "label": "FEATURES - Auto Cleaning Condenser", "value": "Yes" },
+                { "label": "FEATURES - AI Dry", "value": "Yes" },
+                { "label": "Lint Filters", "value": "Yes" },
+                { "label": "Door", "value": "Tempered glass" },
+                { "label": "Drum", "value": "Stainless steel" },
+                { "label": "SMART TECHNOLOGY - ThinQ (Wi-Fi)", "value": "Yes" },
+                { "label": "SMART TECHNOLOGY - Smart Pairing", "value": "Yes" }
+              ]
             }
           }
         }
@@ -8981,51 +8997,68 @@ export const PRODUCTS = [
       {
         "title": "Experience a new standard of laundry in energy class A+++-10%",
         "copy": "With AI DUAL Inverter and great programming algorithms, energy consumption is significantly reduced.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-03-1-energy-efficiency-d.jpg",
+        "poster": "/products/RX10VHP3WR-f1.webp",
         "video": null
       },
       {
         "title": "Cycles tailored to usage habits",
         "copy": "Frequently used cycles are stored along with 13 default cycles, customized to users' individual drying habits.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-08-1-cycle-optimization.jpg",
+        "poster": "/products/RX10VHP3WR-f2.webp",
         "video": null
       },
       {
         "title": "No manual cleaning required for the condenser",
         "copy": "Automatically washes our the condenser giving you more time for other tasks.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-09-1-auto-cleaning-condenser.jpg",
+        "poster": "/products/RX10VHP3WR-f3.webp",
         "video": null
       },
       {
         "title": "Wash and dry in sync",
         "copy": "With Smart pairing, the washer can tell the dryer to select a compatible cycle, making it a great laundry hack.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-10-1-smart-pairing.jpg",
+        "poster": "/products/RX10VHP3WR-f4.webp",
         "video": null
       },
       {
         "title": "Control your laundry anytime, anywhere",
         "copy": "The LG ThinQ™ app allows you to connect with your dryer like never before. Start your load with just the tap of a button. Whether it's everyday maintenance or lager tasks, conveniently monitor your dryer's energy usage through the LG ThinQ™ app.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-11-2-1-remote-operation-d.jpg",
+        "poster": "/products/RX10VHP3WR-f5.webp",
         "video": null
       },
       {
         "title": "AI-enhanced optimal drying",
         "copy": "AI Dry optimizes drying by fabric type and load size, which can help save energy and time for efficient results with soft fabrics.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-05-2-ai-dry-d.jpg",
+        "poster": "/products/RX10VHP3WR-f6.webp",
         "video": null
       },
       {
         "title": "Drying done in just 81 minutes",
         "copy": "Enjoy 81-minute drying, powered by the DUAL Inverter Compressor.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-06-2-turbo-dry-d.jpg",
+        "poster": "/products/RX10VHP3WR-f7.webp",
         "video": null
       },
       {
         "title": "Clothes get a deep clean, reducing the risk of allergies",
         "copy": "Rest easy, knowing that Allergy Care reduces the live dust mites that can cause allergies.",
-        "poster": "https://www.lg.com/content/dam/channel/wcms/my/image-update/washing-machine/rx10vhp3wr-bgwreml/gp1/feature/desktop/dryer-vx-rh90x95v3n-2024-feature-07-2-allergy-care-d.jpg",
+        "poster": "/products/RX10VHP3WR-f8.webp",
         "video": null
       }
+    ],
+    "facts": [
+      { "label": "Type", "value": "Condenser Dryer (Ventless)" },
+      { "label": "MATERIAL & FINISH - Body Color", "value": "Essence White" },
+      { "label": "CAPACITY - Max Dry Capacity(kg)", "value": "10.0" },
+      { "label": "DIMENSIONS & WEIGHTS - Product Dimensions (WxHxD mm)", "value": "600 x 850 x 660" },
+      { "label": "Product Depth with door open 90˚ (mm)", "value": "1140" },
+      { "label": "Weight (kg)", "value": "55" },
+      { "label": "Power supply", "value": "220-240 V~, 50 Hz" },
+      { "label": "FEATURES - DUAL Inverter Heat Pump", "value": "Yes" },
+      { "label": "FEATURES - Auto Cleaning Condenser", "value": "Yes" },
+      { "label": "FEATURES - AI Dry", "value": "Yes" },
+      { "label": "Lint Filters", "value": "Yes" },
+      { "label": "Door", "value": "Tempered glass" },
+      { "label": "Drum", "value": "Stainless steel" },
+      { "label": "SMART TECHNOLOGY - ThinQ (Wi-Fi)", "value": "Yes" },
+      { "label": "SMART TECHNOLOGY - Smart Pairing", "value": "Yes" }
     ]
   },
   {

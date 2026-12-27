@@ -459,7 +459,7 @@ export default {
     was: "Was RM {n}/mth",
     after: "RM {n}/mth from {from}th month onwards. T&C Apply.",
     tnc: "T&C Apply.",
-    stackNote: "Standard promotional price RM {standard}/mth. RM {price}/mth applies only when the additional RM10 monthly discount is also met. A new customer needs at least 2 qualifying units. An existing LG Subscribe customer needs at least 1 qualifying new unit. This stacked price is not the single-unit price.",
+    stackNote: "Standard promo price: RM {standard}/mth. RM {price}/mth only with the extra RM10 monthly discount.",
     airComboNote: "",
     airComboLink: "",
     tbc: "Price to be confirmed",

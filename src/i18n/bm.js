@@ -459,7 +459,7 @@ export default {
     was: "Dulu RM {n}/bulan",
     after: "RM {n}/bulan dari bulan ke-{from} dan seterusnya. T&C terpakai.",
     tnc: "T&C terpakai.",
-    stackNote: "Harga promosi standard RM {standard}/bulan. RM {price}/bulan hanya jika diskaun tambahan RM10 sebulan juga dipenuhi. Pelanggan baharu perlukan sekurang-kurangnya 2 unit yang layak. Pelanggan LG Subscribe sedia ada perlukan sekurang-kurangnya 1 unit baharu yang layak. Harga gabungan ini bukan harga satu unit.",
+    stackNote: "Harga promo standard: RM {standard}/bulan. RM {price}/bulan hanya dengan diskaun tambahan RM10 sebulan.",
     airComboNote: "",
     airComboLink: "Lihat kombo",
     tbc: "Harga akan disahkan",

@@ -24,6 +24,7 @@ export const DIMENSION_FACTS = {
   GXJB18JBQRC: [product("835 x 1860 x 696")],
   GXJB18HBGVR: [product("835 x 1860 x 696")],
   RX10VHP3WR: [product("600 x 850 x 660")],
+  TV2517DV3B: [product("632 x 1018 x 670")],
   "32LX6BDGA": [product("724 x 421 x 28.5")],
 }
 

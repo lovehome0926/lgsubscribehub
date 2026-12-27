@@ -454,7 +454,7 @@ export default {
     was: "原价 RM {n}/月",
     after: "第 {from} 个月起 RM {n}/月。条款适用。",
     tnc: "条款适用。",
-    stackNote: "标准促销价 RM {standard}/月。只有同时符合额外每月 RM10 时，才是 RM {price}/月。新客户至少需要 2 台符合条件的产品。现有 LG Subscribe 客户至少需要 1 台符合条件的新产品。这个叠加价不是单台价格。",
+    stackNote: "标准促销价：RM {standard}/月。只有加上额外每月 RM10 折扣，才是 RM {price}/月。",
     airComboNote: "",
     airComboLink: "查看组合",
     tbc: "价格待确认",

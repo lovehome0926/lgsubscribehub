@@ -214,7 +214,7 @@ export default {
       intro88: "Intro promotional price",
       fullterm: "Promotional price for the contract",
       earlywave: "RM5 off every month",
-      stanby: "Standard promotional price RM119/mth",
+      stanby: "Promo Price RM119/mth",
     },
     tabs: {
       ohsem: "50% 9 MTHS",
@@ -459,7 +459,6 @@ export default {
     was: "Was RM {n}/mth",
     after: "RM {n}/mth from {from}th month onwards. T&C Apply.",
     tnc: "T&C Apply.",
-    stackNote: "Standard promo price: RM {standard}/mth. RM {price}/mth only with the extra RM10 monthly discount.",
     airComboNote: "",
     airComboLink: "",
     tbc: "Price to be confirmed",
@@ -745,6 +744,14 @@ export default {
       quizCindy: "Hi Cindy, I finished the route quiz. The result is “{title}”. I would like to know the next step.",
       quizJoe: "Hi Joe, I finished the route quiz. The result is “{title}”. I would like to know the next step.",
     },
+  },
+  extraDiscount: {
+    headline: "Enjoy an Extra RM10 OFF Every Month!",
+    newCustomers: "New Customers: Subscribe to 2 or more eligible products.",
+    existingCustomers: "Existing LG Subscribe Customers: Subscribe to just 1 additional eligible product.",
+    stanby: "StanbyME 2 (32LX6BDGA): Normal Price RM129/mth, Promo Price RM119/mth, Special Eligible Price RM109/mth.",
+    air: "Air conditioners: RM5 off every month, plus an extra RM10 off for eligible customers. Total savings RM15/month per eligible unit.",
+    wa: "Enjoy an Extra RM10 OFF Every Month! New Customers: Subscribe to 2 or more eligible products. Existing LG Subscribe Customers: Subscribe to just 1 additional eligible product.",
   },
   promoPdf: {
     title: "This month's offers",

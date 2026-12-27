@@ -210,7 +210,7 @@ export default {
       intro88: "首期促销价",
       fullterm: "合约期内的促销价",
       earlywave: "每月减 RM5",
-      stanby: "标准促销价 RM119/月",
+      stanby: "促销价 RM119/月",
     },
     tabs: {
       ohsem: "半价 9 个月",
@@ -454,7 +454,6 @@ export default {
     was: "原价 RM {n}/月",
     after: "第 {from} 个月起 RM {n}/月。条款适用。",
     tnc: "条款适用。",
-    stackNote: "标准促销价：RM {standard}/月。只有加上额外每月 RM10 折扣，才是 RM {price}/月。",
     airComboNote: "",
     airComboLink: "查看组合",
     tbc: "价格待确认",
@@ -740,6 +739,14 @@ export default {
       quizCindy: "你好Cindy，我完成了路线测试，结果是「{title}」。想了解下一步。",
       quizJoe: "你好Joe，我完成了路线测试，结果是「{title}」。想了解下一步。",
     },
+  },
+  extraDiscount: {
+    headline: "每月额外再减 RM10！",
+    newCustomers: "新客户：订阅 2 件或以上合资格产品。",
+    existingCustomers: "现有 LG Subscribe 客户：只需再订阅 1 件合资格产品。",
+    stanby: "StanbyME 2（32LX6BDGA）：原价 RM129/月，促销价 RM119/月，合资格特惠价 RM109/月。",
+    air: "空调：每月先减 RM5；合资格客户再额外减 RM10。每台合资格空调每月共节省 RM15。",
+    wa: "每月额外再减 RM10！新客户：订阅 2 件或以上合资格产品。现有 LG Subscribe 客户：只需再订阅 1 件合资格产品。",
   },
   promoPdf: {
     title: "本月优惠",

@@ -211,7 +211,7 @@ const fridgeDetail = {
     { label: "Glass Door", value: "Yes" },
     { label: "Auto Ice Maker", value: "Yes" },
     { label: "Water Tank", value: "Yes, manual fill" },
-    { label: "Water Tank Capacity", value: "3.8 L" },
+    { label: "Water Tank Capacity", value: "3.0 L" },
     { label: "DIMENSIONS & WEIGHT - Product Dimension (WxHxD, mm)", value: "835 x 1860 x 696" },
     { label: "Fridge Temperature", value: "1 °C to 7 °C" },
     { label: "Freezer Temperature", value: "-23 °C to -15 °C" },

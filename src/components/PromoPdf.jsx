@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react"
 import { Download, X } from "lucide-react"
 import { useLang } from "../i18n/LanguageProvider"
-import { CAMPAIGN } from "../data/promoConfig"
 
 const PDF_URL = "/promo-this-month.pdf"
 const MANIFEST_URL = "/promo-pages/manifest.json"
@@ -27,7 +26,6 @@ export default function PromoPdf() {
   const [pages, setPages] = useState([])
 
   useEffect(() => {
-    if (CAMPAIGN.id === "q1-2027") return undefined
     if (sessionStorage.getItem(STORAGE_KEY)) return undefined
     let cancel = false
     loadPages().then((next) => {

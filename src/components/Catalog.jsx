@@ -15,6 +15,7 @@ import {
 import { campaignActive } from "../data/campaign"
 import { useLang } from "../i18n/LanguageProvider"
 import { productPath, shopGroupPath } from "../router"
+import ExtraDiscountNote from "./ExtraDiscountNote"
 import PromoBadge from "./PromoBadge"
 
 const ICONS = {
@@ -163,6 +164,7 @@ function ProductCard({ listing }) {
               {deal.introMonths ? t("catalog.firstMonths", { n: deal.introMonths }) : theme?.line ? ` · ${theme.line.toLowerCase()}` : ""}
             </p>
           ) : null}
+          {promo?.allowPromotionStacking && promo?.stackedPrice != null ? <ExtraDiscountNote promo={promo} compact /> : null}
         </div>
       ) : (
         <p className="text-lg font-semibold text-gray-400">{t("catalog.tbc")}</p>
@@ -219,6 +221,9 @@ export default function Catalog({ groupId = null, onGroup }) {
             <div className="bg-[#E10600] px-5 py-3 sm:px-6">
               <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/80">{t("campaign.tag")}</p>
               <p className="mt-1 text-lg font-black leading-snug text-[#FFD100] sm:text-xl">{t("campaign.banner")}</p>
+            </div>
+            <div className="px-5 py-4 sm:px-6">
+              <ExtraDiscountNote tone="dark" />
             </div>
           </div>
         ) : null}

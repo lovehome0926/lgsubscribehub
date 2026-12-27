@@ -2,11 +2,12 @@ import { allListings, applyPromo, dealForListing, findProduct, giftForProduct, p
 import { WASHTOWER_RATES } from "../data/promoConfig"
 import { whatsappHref } from "../config"
 import { useLang } from "../i18n/LanguageProvider"
+import ExtraDiscountNote from "./ExtraDiscountNote"
 
 const SECTIONS = [
   { id: "water", categories: ["Water Purifiers"] },
   { id: "laundry", categories: ["Washers", "Washer Dryers", "Dryers"] },
-  { id: "living", categories: ["Refrigerators", "Dishwashers", "TVs"] },
+  { id: "living", categories: ["Refrigerators", "Dishwashers", "TVs", "Lifestyle Screens"] },
   { id: "air", categories: ["Air Conditioners", "Air Purifiers"] },
 ]
 
@@ -131,8 +132,13 @@ function PromoCard({ listing }) {
           {deal.introMonths ? ` · ${t("promotions.intro", { n: deal.introMonths })}` : ""}
         </p>
       ) : null}
+      {deal.promo?.allowPromotionStacking && deal.promo?.stackedPrice != null ? <ExtraDiscountNote promo={deal.promo} compact /> : null}
       <a
-        href={whatsappHref(t("promotions.wa", { name }))}
+        href={whatsappHref(
+          deal.promo?.allowPromotionStacking && deal.promo?.stackedPrice != null
+            ? `${t("promotions.wa", { name })} ${t("extraDiscount.wa")}`
+            : t("promotions.wa", { name }),
+        )}
         target="_blank"
         rel="noreferrer"
         className="mt-4 rounded-full bg-lg-red py-2.5 text-center text-sm font-semibold text-white hover:bg-lg-red-dark"
@@ -156,6 +162,9 @@ export default function Promotions() {
           <h1 className="mt-3 max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl">{t("promotions.title")}</h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-white/80 sm:text-base">{t("promotions.subtitle")}</p>
           <p className="mt-5 max-w-2xl rounded-2xl bg-white/10 px-4 py-3 text-sm leading-6 text-white">{t("promotions.upfront")}</p>
+          <div className="mt-4 max-w-2xl">
+            <ExtraDiscountNote tone="dark" />
+          </div>
         </div>
       </section>
 

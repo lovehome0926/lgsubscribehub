@@ -214,7 +214,7 @@ export default {
       intro88: "Harga promosi intro",
       fullterm: "Harga promosi untuk kontrak",
       earlywave: "RM5 potongan setiap bulan",
-      stanby: "Harga promosi standard RM119/bulan",
+      stanby: "Harga Promo RM119/bulan",
     },
     tabs: {
       ohsem: "50% 9 BLN",
@@ -459,7 +459,6 @@ export default {
     was: "Dulu RM {n}/bulan",
     after: "RM {n}/bulan dari bulan ke-{from} dan seterusnya. T&C terpakai.",
     tnc: "T&C terpakai.",
-    stackNote: "Harga promo standard: RM {standard}/bulan. RM {price}/bulan hanya dengan diskaun tambahan RM10 sebulan.",
     airComboNote: "",
     airComboLink: "Lihat kombo",
     tbc: "Harga akan disahkan",
@@ -745,6 +744,14 @@ export default {
       quizCindy: "Hai Cindy, saya siap kuiz laluan. Keputusan ialah “{title}”. Saya ingin tahu langkah seterusnya.",
       quizJoe: "Hai Joe, saya siap kuiz laluan. Keputusan ialah “{title}”. Saya ingin tahu langkah seterusnya.",
     },
+  },
+  extraDiscount: {
+    headline: "Nikmati Tambahan RM10 OFF Setiap Bulan!",
+    newCustomers: "Pelanggan Baharu: Langgan 2 atau lebih produk yang layak.",
+    existingCustomers: "Pelanggan LG Subscribe Sedia Ada: Langgan hanya 1 produk tambahan yang layak.",
+    stanby: "StanbyME 2 (32LX6BDGA): Harga Biasa RM129/bulan, Harga Promo RM119/bulan, Harga Khas Layak RM109/bulan.",
+    air: "Penghawa dingin: potongan RM5 setiap bulan, serta tambahan RM10 untuk pelanggan yang layak. Jumlah penjimatan RM15/bulan bagi setiap unit yang layak.",
+    wa: "Nikmati Tambahan RM10 OFF Setiap Bulan! Pelanggan Baharu: Langgan 2 atau lebih produk yang layak. Pelanggan LG Subscribe Sedia Ada: Langgan hanya 1 produk tambahan yang layak.",
   },
   promoPdf: {
     title: "Tawaran bulan ini",

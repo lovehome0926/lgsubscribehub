@@ -5,6 +5,7 @@ import { whatsappHref } from "../config"
 import { localizePdp } from "../i18n/pdpFeatures"
 import { useLang } from "../i18n/LanguageProvider"
 import CroppedPhoto from "./CroppedPhoto"
+import ExtraDiscountNote from "./ExtraDiscountNote"
 import PromoBadge from "./PromoBadge"
 
 const FEATURE_ICONS = {
@@ -486,7 +487,7 @@ export default function ProductDetail({ product, onBack, initialSpecId, initialC
   const giftNote = giftForProduct(product) && payMode === "subscribe" ? t("pdp.waBundleNote") : ""
   const waText =
     activePromo && payMode === "subscribe" && price.now != null
-      ? `${t("pdp.waPromo", { name: product.name, model: modelCode, price: price.now })}${giftNote}`
+      ? `${t("pdp.waPromo", { name: product.name, model: modelCode, price: price.now })}${activePromo?.allowPromotionStacking && activePromo?.stackedPrice != null ? ` ${t("extraDiscount.wa")}` : ""}${giftNote}`
       : payMode === "outright"
         ? t("pdp.waOutright", {
             model: modelCode,
@@ -504,7 +505,7 @@ export default function ProductDetail({ product, onBack, initialSpecId, initialC
             visit: careKey === "visit" ? t("pdp.visitSuffix", { n: visitCycle }) : "",
             price: price.now ?? "TBC",
             promo: activePromo ? ` (${activePromo.title})` : "",
-          })}${giftNote}`
+          })}${activePromo?.allowPromotionStacking && activePromo?.stackedPrice != null ? ` ${t("extraDiscount.wa")}` : ""}${giftNote}`
 
   function selectColor(id) {
     const next = palette.find((item) => item.id === id)
@@ -635,11 +636,7 @@ export default function ProductDetail({ product, onBack, initialSpecId, initialC
             {payMode === "subscribe" && activePromo ? (
               <div className="mt-4">
                 <PromoBadge promo={activePromo} />
-                {activePromo.allowPromotionStacking && activePromo.stackedPrice != null ? (
-                  <p className="mt-2 text-xs leading-5 text-lg-muted">
-                    {t("pdp.stackNote", { price: activePromo.stackedPrice, standard: activePromo.promoPrice })}
-                  </p>
-                ) : null}
+                {activePromo?.allowPromotionStacking && activePromo?.stackedPrice != null ? <ExtraDiscountNote promo={activePromo} /> : null}
               </div>
             ) : null}
 

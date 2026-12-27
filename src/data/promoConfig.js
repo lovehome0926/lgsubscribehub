@@ -232,9 +232,8 @@ const PLANS = {
     intro("WT2520NHEGR", null, 84, "combined", null, 30, 250),
   ],
   WT1410NHB: [
-    // 5-year normals on the site are 220 / 210. The brief lists 199 / 189. Left unchanged and flagged.
-    intro("WT1410NHB", null, 60, "visit", 6, 24, null),
-    intro("WT1410NHB", null, 60, "combined", null, 23, null),
+    intro("WT1410NHB", null, 60, "visit", 6, 24, 199),
+    intro("WT1410NHB", null, 60, "combined", null, 23, 189),
     intro("WT1410NHB", null, 84, "visit", 6, 21, 179),
     intro("WT1410NHB", null, 84, "combined", null, 20, 169),
   ],

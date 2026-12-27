@@ -61,6 +61,7 @@ function patchQ1Normals(product) {
   }
   if (product.model === "WT1410NHB") {
     return withSubscribe(product, {
+      60: { combined: 189, visit: { 6: 199, 12: null, 24: null } },
       84: { combined: 169, visit: { 6: 179, 12: null, 24: null } },
     })
   }

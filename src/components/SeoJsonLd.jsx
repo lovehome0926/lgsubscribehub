@@ -48,9 +48,9 @@ export default function SeoJsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress: store.address,
-      addressLocality: store.shortName.includes("Parit Raja") ? "Parit Raja" : "Batu Pahat",
+      addressLocality: "Batu Pahat",
       addressRegion: "Johor",
-      postalCode: store.shortName.includes("Parit Raja") ? "66400" : "83000",
+      postalCode: "83000",
       addressCountry: "MY",
     },
   }))

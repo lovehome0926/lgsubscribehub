@@ -42,7 +42,7 @@ export const INDEPENDENCE_NOTICE =
   "This website is independently managed by DNC HOME APPLIANCES and is not the official LG Malaysia website."
 
 export const DISCLAIMER =
-  "This website is managed by DNC HOME APPLIANCES (SSM: 202403249616/JR0168103-P). We operate physical store locations at Taman Flora Utama (Brandshop Batu Pahat) and Lotus's Parit Raja (Brandkiosk) for LG Subscribe product inquiries, package explanation, promotion information, registration guidance and application support. This is not the official LG Malaysia corporate website. We do not collect passwords, OTPs, bank card details or sensitive login information through this website."
+  "This website is managed by DNC HOME APPLIANCES (SSM: 202403249616/JR0168103-P). We operate a physical store location at Taman Flora Utama (Brandshop Batu Pahat) for LG Subscribe product inquiries, package explanation, promotion information, registration guidance and application support. This is not the official LG Malaysia corporate website. We do not collect passwords, OTPs, bank card details or sensitive login information through this website."
 
 export const WATERMARK = "Cindy 0177473787"
 

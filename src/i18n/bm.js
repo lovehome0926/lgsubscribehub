@@ -331,7 +331,7 @@ export default {
     eyebrow: "Mula di sini",
     title: "Apa yang anda mahu buat?",
     shop: { name: "Kedai", blurb: "Lihat pelan bulanan dan promo bulan ini." },
-    stores: { name: "Cawangan", blurb: "Brandshop Batu Pahat dan kiosk Parit Raja." },
+    stores: { name: "Cawangan", blurb: "Brandshop Batu Pahat." },
     reviews: { name: "Ulasan", blurb: "Gambar pemasangan dan penilaian pelanggan." },
     care: { name: "CareShip", blurb: "Servis 1 tahun atau 2 tahun untuk pemilik." },
     career: { name: "Kerjaya / Sertai pasukan", blurb: "Jualan, pengambilan dan pilihan dwi-laluan." },
@@ -372,7 +372,7 @@ export default {
   },
   stores: {
     eyebrow: "Lawati kami",
-    title: "Dua lokasi LG Subscribe di Batu Pahat",
+    title: "Lokasi LG Subscribe di Batu Pahat",
     lead: "Masuk untuk melihat produk, penjelasan pakej, butiran promosi dan sokongan permohonan. Tanya {advisor} di",
     maps: "Buka di Google Maps",
   },
@@ -397,7 +397,7 @@ export default {
     items: [
       {
         q: "Adakah ini laman rasmi LG Malaysia?",
-        a: "Tidak. Halaman ini diurus secara bebas oleh DNC HOME APPLIANCES untuk pertanyaan LG Subscribe, penjelasan pakej, promosi dan sokongan permohonan di Batu Pahat dan Parit Raja. Ini bukan laman rasmi LG Electronics Malaysia, dan kami tidak mengumpul kata laluan, OTP atau butiran kad bank di sini.",
+        a: "Tidak. Halaman ini diurus secara bebas oleh DNC HOME APPLIANCES untuk pertanyaan LG Subscribe, penjelasan pakej, promosi dan sokongan permohonan di Batu Pahat. Ini bukan laman rasmi LG Electronics Malaysia, dan kami tidak mengumpul kata laluan, OTP atau butiran kad bank di sini.",
       },
       {
         q: "LG Subscribe sewa atau beli?",
@@ -409,7 +409,7 @@ export default {
       },
       {
         q: "Di mana boleh lawat, dan kawasan mana boleh dipasang?",
-        a: "Lawati LG Brandshop Batu Pahat (Taman Flora Utama) atau LG Brandkiosk di Lotus's Parit Raja. Pemasangan diatur selepas kelulusan, dengan liputan tertumpu di Semenanjung Malaysia. WhatsApp Cindy di 017-7473787 untuk waktu kedai dan soalan tinjauan tapak.",
+        a: "Lawati LG Brandshop Batu Pahat (Taman Flora Utama). Pemasangan diatur selepas kelulusan, dengan liputan tertumpu di Semenanjung Malaysia. WhatsApp Cindy di 017-7473787 untuk waktu kedai dan soalan tinjauan tapak.",
       },
       {
         q: "Boleh tamatkan kontrak awal?",
@@ -445,7 +445,7 @@ export default {
     copyright:
       "Imej produk daripada bahan rasmi LG. Yuran langganan, tempoh dan kandungan CareShip™ berbeza mengikut produk dan kontrak.",
     legal:
-      "Laman ini diurus oleh DNC HOME APPLIANCES (SSM: 202403249616/JR0168103-P). Kami mengendalikan lokasi fizikal di Taman Flora Utama (Brandshop Batu Pahat) dan Lotus's Parit Raja (Brandkiosk) untuk pertanyaan produk LG Subscribe, penjelasan pakej, maklumat promosi, panduan pendaftaran dan sokongan permohonan. Ini bukan laman korporat rasmi LG Malaysia. Kami tidak mengumpul kata laluan, OTP, butiran kad bank atau maklumat log masuk sensitif melalui laman ini.",
+      "Laman ini diurus oleh DNC HOME APPLIANCES (SSM: 202403249616/JR0168103-P). Kami mengendalikan lokasi fizikal di Taman Flora Utama (Brandshop Batu Pahat) untuk pertanyaan produk LG Subscribe, penjelasan pakej, maklumat promosi, panduan pendaftaran dan sokongan permohonan. Ini bukan laman korporat rasmi LG Malaysia. Kami tidak mengumpul kata laluan, OTP, butiran kad bank atau maklumat log masuk sensitif melalui laman ini.",
   },
   pdp: {
     shop: "Kedai",

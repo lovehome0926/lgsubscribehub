@@ -327,7 +327,7 @@ export default {
     eyebrow: "从这里开始",
     title: "您想先看什么？",
     shop: { name: "选购", blurb: "查看月租方案与本月促销。" },
-    stores: { name: "门店", blurb: "峇株 Brandshop 与巴力拉惹摊位。" },
+    stores: { name: "门店", blurb: "峇株 Brandshop。" },
     reviews: { name: "评价", blurb: "安装照片与顾客评分。" },
     care: { name: "CareShip", blurb: "给机主的 1 年或 2 年保养。" },
     career: { name: "招商 / 加入团队", blurb: "了解销售、招募与双轨路线。" },
@@ -368,7 +368,7 @@ export default {
   },
   stores: {
     eyebrow: "欢迎到店",
-    title: "峇株巴辖两家 LG Subscribe 门店",
+    title: "峇株巴辖 LG Subscribe 门店",
     lead: "可到店看机、了解配套、促销与申请协助。请找 {advisor}，电话",
     maps: "打开 Google 地图",
   },
@@ -393,7 +393,7 @@ export default {
     items: [
       {
         q: "这是 LG 马来西亚官方网站吗？",
-        a: "不是。本页由 DNC HOME APPLIANCES 独立运营，为峇株巴辖与巴力拉惹提供 LG Subscribe 咨询、配套说明、促销与申请协助。这不是 LG Electronics Malaysia 官方网站，我们也不会在此收集密码、OTP 或银行卡资料。",
+        a: "不是。本页由 DNC HOME APPLIANCES 独立运营，为峇株巴辖提供 LG Subscribe 咨询、配套说明、促销与申请协助。这不是 LG Electronics Malaysia 官方网站，我们也不会在此收集密码、OTP 或银行卡资料。",
       },
       {
         q: "LG Subscribe 是租赁还是买断？",
@@ -405,7 +405,7 @@ export default {
       },
       {
         q: "可以去哪里看，安装覆盖哪些区域？",
-        a: "可到 LG Brandshop Batu Pahat（Taman Flora Utama）或 Lotus's Parit Raja 的 LG Brandkiosk。审核通过后安排安装，覆盖以西马为主。WhatsApp Cindy 017-7473787 查询营业时间与勘察问题。",
+        a: "可到 LG Brandshop Batu Pahat（Taman Flora Utama）。审核通过后安排安装，覆盖以西马为主。WhatsApp Cindy 017-7473787 查询营业时间与勘察问题。",
       },
       {
         q: "可以提前解约吗？",
@@ -440,7 +440,7 @@ export default {
     disclaimer: "免责声明",
     copyright: "产品图片来自 LG 官方资料。订阅费用、期限与 CareShip™ 内容因产品与合约而异。",
     legal:
-      "本网站由 DNC HOME APPLIANCES（SSM: 202403249616/JR0168103-P）运营。我们在 Taman Flora Utama（Brandshop Batu Pahat）与 Lotus's Parit Raja（Brandkiosk）设有实体门店，提供 LG Subscribe 产品咨询、配套说明、促销信息、注册指引与申请协助。这不是 LG 马来西亚官方企业网站。我们不会通过本网站收集密码、OTP、银行卡资料或敏感登录信息。",
+      "本网站由 DNC HOME APPLIANCES（SSM: 202403249616/JR0168103-P）运营。我们在 Taman Flora Utama（Brandshop Batu Pahat）设有实体门店，提供 LG Subscribe 产品咨询、配套说明、促销信息、注册指引与申请协助。这不是 LG 马来西亚官方企业网站。我们不会通过本网站收集密码、OTP、银行卡资料或敏感登录信息。",
   },
   pdp: {
     shop: "选购",
